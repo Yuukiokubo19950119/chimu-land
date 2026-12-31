@@ -1,6 +1,6 @@
 <!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CHIMU LAND</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="CHIMU LAND"><meta name="theme-color" content="#080f20"><link rel="apple-touch-icon" sizes="180x180" href="chimu-icon.png"><link rel="icon" type="image/png" href="chimu-icon.png"><style> *{box-sizing:border-box}body{margin:0;background:#080f20;color:#eee;font:16px system-ui}main{max-width:560px;margin:auto;padding:20px 16px 100px}h1,h2,h3{color:#f5d58d}header{text-align:center;letter-spacing:2px}small{color:#aab6ca}section,.tile{background:#142035;border:1px solid #34435e;border-radius:14px;padding:15px;margin:12px 0}button{font:inherit;color:#f5d58d;background:#23334d;border:1px solid #8e7446;border-radius:10px;padding:12px;cursor:pointer}button:disabled{opacity:.45}button.gold{background:#d9b76e;color:#30220e;font-weight:bold}button.wide{width:100%}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{text-align:center;margin:0;min-height:105px}.tile b{display:block;color:#f5d58d;font-size:13px}.emoji{font-size:30px}nav{position:fixed;bottom:0;left:0;right:0;background:#101a2c;display:flex;justify-content:center;padding:8px 4px calc(8px + env(safe-area-inset-bottom));gap:5px}nav button{font-size:12px;padding:12px 6px;white-space:nowrap;min-width:0;min-height:44px}nav button[aria-current="page"]{background:#d9b76e;color:#30220e;font-weight:bold}@media(max-width:350px){nav{gap:4px}nav button{padding-inline:4px;font-size:11px}}input{background:#080f20;color:white;border:1px solid #64748b;border-radius:8px;padding:10px;font:inherit;width:100%}.muted{color:#aab6ca;font-size:13px}.price{font-size:26px;color:#f5d58d}hr{border:0;border-top:1px solid #34435e} .notice{color:#f5d58d;font-size:13px} .orderrow{display:grid;grid-template-columns:minmax(0,1fr) 44px 36px 44px;gap:8px;align-items:center;margin:12px 0}.orderrow b{text-align:center}.orderrow button{padding:12px 0}.chestresult:disabled{opacity:1}.choice{display:grid;gap:10px;margin-top:14px}main{padding-bottom:150px}#spin{scroll-margin-bottom:100px}.jp{color:#d1d7e0;font-size:12px;margin:4px 0 8px}.testbanner{color:#ffd078;border-color:#d99b39;background:#3c301a;text-align:center;font-weight:bold}.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.reels button{font-size:32px;min-height:80px}.scratchgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.scratchgrid button{min-height:76px;font-size:24px}.diceface{font-size:30px;text-align:center;color:#f5d58d}select{background:#23334d;color:#fff;border:1px solid #8e7446;border-radius:8px;padding:10px;font:inherit;max-width:100%}.stopped:disabled,.opened:disabled{opacity:1;background:#304563}.rollingreel{display:inline-block;animation:reel .12s infinite linear}.reveal{animation:reveal .35s ease-out}.bombart{text-align:center;font-size:76px;margin:12px}.boom,.safe{animation:reveal .45s ease-out}.dicegroup{display:flex;justify-content:center;gap:16px;margin:20px 0}.diceface{flex:0 1 100px}.die{width:64px;height:64px;margin:0 auto 8px;display:grid;place-items:center;background:linear-gradient(145deg,#ffe5a3,#9d7130);color:#30220e;font-size:17px;font-weight:bold}.tumble{animation:tumble .3s linear infinite}.track{position:relative;height:48px;border-radius:8px;overflow:visible;margin:30px 0}.track span{display:block;position:absolute;height:100%;top:0}.pointer{position:absolute;top:-14px;width:3px;height:76px;transform:translateX(-50%);background:white;box-shadow:0 0 6px white;z-index:2}.cardface{background:#f5f0e4;color:#192438;border-radius:12px;padding:20px;text-align:center;font-size:42px;font-weight:bold;max-width:120px;margin:12px auto}.rolls{text-align:center;font-size:38px;letter-spacing:4px}.ranklegend{font-size:12px;color:#cbd5e1;line-height:1.7}@keyframes tumble{from{transform:rotate(-30deg) scale(.85)}to{transform:rotate(330deg) scale(1)}}@keyframes reel{from{transform:translateY(-4px);opacity:.65}to{transform:translateY(4px);opacity:1}}@keyframes reveal{from{transform:scale(.8);opacity:.4}to{transform:scale(1);opacity:1}}.reels button{height:112px;min-width:0;padding:8px 2px}.reels button small{font-size:12px;white-space:nowrap;display:block;margin-top:5px}.reels button span{display:inline-block;height:40px}.wireboard{width:100%;display:block}.wirecut{animation:reveal .3s ease-out}.cardflip{animation:flip .3s ease-out}@keyframes flip{0%{transform:perspective(400px) rotateY(85deg)}100%{transform:perspective(400px) rotateY(0)}}.pipdie{display:inline-grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);width:46px;height:46px;padding:7px;gap:2px;background:linear-gradient(145deg,#fff,#c9ced8);box-shadow:2px 3px 0 #8792a3;border-radius:9px;vertical-align:middle}.pipdie i{border-radius:50%;align-self:center;justify-self:center;width:8px;height:8px;background:transparent}.pipdie i.on{background:#17202e}.pipdie i.red{background:#cf3340;width:12px;height:12px}.rolls{display:flex;justify-content:center;gap:12px;letter-spacing:0;margin:12px 0}.winner{border-color:#d9b76e!important;box-shadow:0 0 10px #d9b76e55}.racelane{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:6px;margin:5px 0;font-size:11px}.racebar{height:23px;position:relative;border-right:2px dashed #f5d58d;background:#23334d;border-radius:4px}.horse{position:absolute;top:0;left:0;transition:left .12s linear;font-size:17px}.racepick{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.racepick button{font-size:12px;padding:10px 3px}.racepick .selected:disabled{background:#d9b76e;color:#30220e;opacity:1}.eventdie{font-size:26px}.eventtag{color:#ffd078}.eventtile{margin-top:10px}.wirechoices button{padding:12px 4px}.cardface{min-height:90px}.racefinish{font-size:13px;line-height:1.7}dialog{background:#142035;color:#eee;border:1px solid #d9b76e;border-radius:16px;width:min(92vw,520px);max-height:85vh;overflow:auto;padding:16px}dialog::backdrop{background:#000b}details{margin:12px 0}summary{cursor:pointer;color:#f5d58d}  .rules13{margin:10px 0;padding:12px;border:1px solid #a68a4c;border-radius:12px;background:#141e30}.rules13 summary{color:#ffda8b;cursor:pointer}.rules13 p{line-height:1.6;font-size:14px}dialog h2:focus{outline:none}dialog .editline{margin:4px 0;padding:0}dialog .editline input{padding:8px;min-height:36px}.poker13{display:flex;gap:5px;justify-content:center}.poker13 button{flex:1;min-width:0;padding:12px 2px;background:#f4efe2;color:#172033;font-size:19px}.poker13 button.selected{outline:3px solid #e6bd65;transform:translateY(-5px)}.dart13{width:100%;touch-action:manipulation;display:block}.dartgauge{position:relative;height:18px;background:linear-gradient(90deg,#8c5060,#e4b94e 35%,#55d88b 45%,#55d88b 55%,#e4b94e 65%,#8c5060);margin:16px 0;border-radius:5px}.dartgauge b{position:absolute;top:-4px;height:26px;width:3px;background:white;box-shadow:0 0 5px white}
 .reward14{color:var(--rank)!important;text-shadow:0 0 16px color-mix(in srgb,var(--rank),transparent 55%)}.prpanel14{border:1px solid #64dfff;border-radius:16px;padding:12px;background:linear-gradient(145deg,#111c31,#172c3c);margin-top:12px}.prpanel14 h2{color:#7cf4e3;text-align:center}.celebrate14{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;pointer-events:none;font-size:clamp(25px,8vw,48px);font-weight:900;letter-spacing:2px;color:var(--rank);text-shadow:0 0 14px var(--rank);background:#080e1daa;animation:award14 .85s both}.celebrate14.prestige14{background:#070d1fee;color:#a5fff1;animation:award14 1.5s both;text-shadow:0 0 18px #63ded7,0 0 40px #be84ff}.celebrate14 i{position:absolute;left:50%;top:50%;width:7px;height:11px;border-radius:2px;animation:particle14 .8s ease-out both;transform:rotate(var(--a)) translateX(var(--d))}.chestOpen14{animation:chest14 .75s ease-in-out both}.poker13 button:disabled{opacity:1}.poker13 button.flip14{animation:flip14 .4s ease both}.poker13 button.role14{box-shadow:0 0 9px #d9b76e88}.reels:has(.stopped):has(.rollingreel) .stopped{box-shadow:0 0 8px #e4b94e66}.dart13{overflow:visible}@keyframes award14{0%{opacity:0;transform:scale(.94)}20%,70%{opacity:1;transform:scale(1)}100%{opacity:0}}@keyframes particle14{from{transform:rotate(var(--a)) translateX(0);opacity:1}to{transform:rotate(var(--a)) translateX(var(--d));opacity:0}}@keyframes chest14{0%,100%{transform:scale(1)}25%{transform:rotate(-4deg)}50%{transform:rotate(4deg);box-shadow:0 0 25px #f5d58d}75%{transform:scale(1.06);background:#655431}}@keyframes flip14{0%{transform:rotateY(0)}50%{transform:rotateY(90deg);background:#a68a4c}100%{transform:rotateY(0)}}@media(prefers-reduced-motion:reduce){.celebrate14,.celebrate14 i,.chestOpen14,.poker13 button.flip14{animation:none}.celebrate14{opacity:0}}
-</style><style>.prizerow{display:grid;grid-template-columns:minmax(0,1fr) 64px 64px;gap:8px;align-items:center;margin:12px 0}.prizerow button{padding:12px 4px}.prizerow span{overflow-wrap:anywhere}.prizecompact{padding:10px;margin:6px 0;display:grid;grid-template-columns:55px 1fr;gap:3px 8px}.prizecompact h3{grid-row:1/span 12;margin:0;font-size:15px}.prizecompact div{grid-column:2;font-size:14px}#prizeDialog{overflow:hidden}#prizeDialog h2{margin:0 0 10px;font-size:20px}.prizescroll{max-height:60dvh;overflow:auto;margin-bottom:12px}.racepick button{height:86px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}.racepick small{font-size:11px;color:inherit;overflow-wrap:anywhere}.racelane{grid-template-columns:100px 1fr}.racelane>span{overflow-wrap:anywhere}.editline{display:grid;grid-template-columns:1fr 1.3fr;align-items:center;gap:10px;margin:8px 0}.editline input,.editline select{min-width:0}.editfoot{position:sticky;bottom:0;background:#142035;padding:10px 0;display:grid;gap:8px}.opening{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 35%,#25324b,#080f20 65%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:#f5d58d}.opening h1{font-size:clamp(36px,10vw,60px);letter-spacing:3px;margin:12px 0}.opening .star{font-size:52px;animation:reveal 1s ease-out}.opening button{margin-top:32px;min-width:200px}.opening p{letter-spacing:2px} .prizecompact{grid-template-rows:auto;align-items:start;padding:7px 9px;margin:4px 0;gap:0 8px}.prizecompact h3{grid-row:1;margin:0}.prizecompact .prizeitems{grid-column:2;display:grid;gap:2px;line-height:1.35}.prizecompact .prizeitems div{font-size:14px}.prizescroll{max-height:calc(85dvh - 115px)}.racelane{grid-template-columns:minmax(110px,43%) minmax(0,1fr)}.racelane>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px}.racelane .pickedstar{color:#f5d58d}.dangerbtn{border-color:#e86e78;color:#ffb0b6}.ratebad{color:#ff7787!important}.rategood{color:#9ed5b2!important}</style><main id="app"><header><h1>CHIMU LAND</h1><p>Ver.1.1.1</p></header><section>ブラウザでJavaScriptを有効にして開いてください。プレビューでは操作できない場合があります。</section></main><nav id="nav"></nav><style>.poker13 button.back15{background:#263c60!important;color:#f5d58b!important;border:2px solid #c3a564;animation:none}.poker13 button.open15{animation:open15 .24s ease-out both}.poker13 button.role14{box-shadow:0 0 10px #f5d58b, inset 0 0 0 2px #d5ae52}.chestShake15{animation:shake15 .48s ease-in-out infinite!important}.chestFlash15{animation:flash15 .5s ease-out both!important}.reach15 .stopped{animation:reach15 .8s ease-in-out infinite alternate}.reach15 button:not(.stopped){outline:2px solid #f0cf88;outline-offset:2px}.reachLabel15{text-align:center;letter-spacing:.12em;color:#ffda8b;animation:reach15 .8s ease-in-out infinite alternate}@keyframes open15{from{transform:rotateY(90deg);opacity:.6}to{transform:rotateY(0);opacity:1}}@keyframes shake15{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px) rotate(-4deg)}75%{transform:translateX(6px) rotate(4deg)}}@keyframes flash15{0%{box-shadow:0 0 0 var(--chestColor);transform:scale(1)}55%{box-shadow:0 0 30px var(--chestColor);transform:scale(1.05)}100%{box-shadow:0 0 8px var(--chestColor);transform:scale(1)}}@keyframes reach15{from{box-shadow:0 0 3px #e4b94e66}to{box-shadow:0 0 14px #e4b94eaa}}@media(prefers-reduced-motion:reduce){.poker13 button.open15,.chestShake15,.chestFlash15,.reach15 .stopped,.reachLabel15{animation:none!important}}</style><style>/* Ver.1.1 additions */
+</style><style>.prizerow{display:grid;grid-template-columns:minmax(0,1fr) 64px 64px;gap:8px;align-items:center;margin:12px 0}.prizerow button{padding:12px 4px}.prizerow span{overflow-wrap:anywhere}.prizecompact{padding:10px;margin:6px 0;display:grid;grid-template-columns:55px 1fr;gap:3px 8px}.prizecompact h3{grid-row:1/span 12;margin:0;font-size:15px}.prizecompact div{grid-column:2;font-size:14px}#prizeDialog{overflow:hidden}#prizeDialog h2{margin:0 0 10px;font-size:20px}.prizescroll{max-height:60dvh;overflow:auto;margin-bottom:12px}.racepick button{height:86px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}.racepick small{font-size:11px;color:inherit;overflow-wrap:anywhere}.racelane{grid-template-columns:100px 1fr}.racelane>span{overflow-wrap:anywhere}.editline{display:grid;grid-template-columns:1fr 1.3fr;align-items:center;gap:10px;margin:8px 0}.editline input,.editline select{min-width:0}.editfoot{position:sticky;bottom:0;background:#142035;padding:10px 0;display:grid;gap:8px}.opening{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 35%,#25324b,#080f20 65%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:#f5d58d}.opening h1{font-size:clamp(36px,10vw,60px);letter-spacing:3px;margin:12px 0}.opening .star{font-size:52px;animation:reveal 1s ease-out}.opening button{margin-top:32px;min-width:200px}.opening p{letter-spacing:2px} .prizecompact{grid-template-rows:auto;align-items:start;padding:7px 9px;margin:4px 0;gap:0 8px}.prizecompact h3{grid-row:1;margin:0}.prizecompact .prizeitems{grid-column:2;display:grid;gap:2px;line-height:1.35}.prizecompact .prizeitems div{font-size:14px}.prizescroll{max-height:calc(85dvh - 115px)}.racelane{grid-template-columns:minmax(110px,43%) minmax(0,1fr)}.racelane>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px}.racelane .pickedstar{color:#f5d58d}.dangerbtn{border-color:#e86e78;color:#ffb0b6}.ratebad{color:#ff7787!important}.rategood{color:#9ed5b2!important}</style><main id="app"><header><h1>CHIMU LAND</h1><p>Ver.1.1.2</p></header><section>ブラウザでJavaScriptを有効にして開いてください。プレビューでは操作できない場合があります。</section></main><nav id="nav"></nav><style>.poker13 button.back15{background:#263c60!important;color:#f5d58b!important;border:2px solid #c3a564;animation:none}.poker13 button.open15{animation:open15 .24s ease-out both}.poker13 button.role14{box-shadow:0 0 10px #f5d58b, inset 0 0 0 2px #d5ae52}.chestShake15{animation:shake15 .48s ease-in-out infinite!important}.chestFlash15{animation:flash15 .5s ease-out both!important}.reach15 .stopped{animation:reach15 .8s ease-in-out infinite alternate}.reach15 button:not(.stopped){outline:2px solid #f0cf88;outline-offset:2px}.reachLabel15{text-align:center;letter-spacing:.12em;color:#ffda8b;animation:reach15 .8s ease-in-out infinite alternate}@keyframes open15{from{transform:rotateY(90deg);opacity:.6}to{transform:rotateY(0);opacity:1}}@keyframes shake15{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px) rotate(-4deg)}75%{transform:translateX(6px) rotate(4deg)}}@keyframes flash15{0%{box-shadow:0 0 0 var(--chestColor);transform:scale(1)}55%{box-shadow:0 0 30px var(--chestColor);transform:scale(1.05)}100%{box-shadow:0 0 8px var(--chestColor);transform:scale(1)}}@keyframes reach15{from{box-shadow:0 0 3px #e4b94e66}to{box-shadow:0 0 14px #e4b94eaa}}@media(prefers-reduced-motion:reduce){.poker13 button.open15,.chestShake15,.chestFlash15,.reach15 .stopped,.reachLabel15{animation:none!important}}</style><style>/* Ver.1.1 additions */
 textarea{display:block;width:100%;min-height:110px;padding:12px;border:1px solid #52617c;background:#0b1425;color:#eee;border-radius:10px;font:inherit;resize:vertical;line-height:1.55}
 .memo11{border:1px solid #45516a;padding:12px;border-radius:12px;margin:12px 0}.memo11 textarea{margin:12px 0 6px}.memo-status11{display:block;min-height:1.3em}.dice-min11{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.dice-min11 label{color:#e6cf9b}.dice-min11 input{margin-top:4px}.guide-row11{padding:11px 0;border-bottom:1px solid #46506a;font-size:14px;line-height:1.5}.guide-row11 .row{margin:0 0 7px;gap:7px}.guide-row11 .row b:first-child{overflow-wrap:anywhere;min-width:0}.guide-row11 .row b:last-child{flex-shrink:0}.guide-scroll11{max-height:60vh;max-height:60dvh;overflow-y:auto;overscroll-behavior:contain;margin-bottom:14px}.rule-cards11{display:flex;gap:5px;margin-bottom:6px}.rule-card11{flex:1;min-width:0;max-width:52px;aspect-ratio:3/4;border-radius:6px;background:linear-gradient(145deg,#fffdf1,#ded9d0);border:1px solid #bbaa8f;color:#1a283e;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:clamp(12px,4vw,18px);font-weight:700}.rule-card11.red11{color:#b32a40}.rule-card11.joker11{color:#703a9f;font-size:9px}.rule-dice11{display:flex;gap:10px;margin:8px 0}.rule-dice11 .pipdie{width:40px;height:40px;padding:5px}.event-admin-person11{border-bottom:1px solid #45516a;padding-bottom:9px}.prize-edit11{padding:10px 0;border-bottom:1px solid #45516a}.prize-edit11 label{display:block;margin:4px 0}.prize-edit11 input,.prize-edit11 select{margin:5px 0}.opening .special-entry11{width:min(88%,320px);background:linear-gradient(145deg,#8c283b,#4e1a29);border:1px solid #e4c37d;box-shadow:0 7px 22px #0005;color:#ffe2a3;margin-top:12px;padding:13px;display:grid;gap:4px;justify-items:center}.special-entry11 small{font-size:10px;letter-spacing:2px;color:#e7c589}.special-entry11 b{font-size:17px}.opening{overflow-y:auto;min-height:0}.opening .event-test11{margin-top:7px}
 .special11{position:fixed;z-index:150;inset:0;overflow:auto;overscroll-behavior:contain;background:radial-gradient(ellipse at 50% 22%,#64283d 0,#321c30 28%,#171724 66%,#0d1020 100%);color:#f7e2bc;isolation:isolate;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);font-family:system-ui,sans-serif}
@@ -152,8 +152,47 @@ dialog select,dialog input:not([type=checkbox]),dialog textarea{box-sizing:borde
 .schedule-route112{font-size:13px;overflow-wrap:anywhere;line-height:1.6}
 .schedule-full112{width:96vw!important;max-width:96vw!important;padding:8px!important}
 .schedule-full-scroll112{overflow:auto;max-height:73vh;touch-action:pan-x pan-y}.schedule-full-scroll112 img{width:1206px;max-width:none;height:auto;display:block}
-</style><script>
-let testMode=false;let gameState=null;let diceCount=1,diceSides=[6,6,6],diceResult=[];const jp=['デイリールーレット','ウィークリールーレット','宝箱ガチャ','スロットマシン','爆弾解除','スクラッチくじ','ギリギリストップ','ハイ＆ロー','チンチロ対決','ちむカップ','ダーツチャレンジ','ポーカーチャレンジ'];const canPlay=()=>testMode||!!current();const DEV11=false;const KEY=DEV11?'chimu-land-v111-dev':'chimu-land-v01';const items=['片面チェキ','キャストドリンク','料理','ボトル小','ボトル中','ボトル大','両面チェキ','デコチェキ'],prices=[1000,1000,1000,8800,17600,33000,1100,1300];const games=[['🎡','DAILY ROULETTE','約5秒'],['👑','WEEKLY ROULETTE','約5秒'],['🎁','TREASURE GACHA','5〜10秒'],['🎰','SLOT MACHINE','5〜30秒'],['💣','BOMB DEFUSE','15〜30秒'],['🎫','SCRATCH','5〜10秒'],['🎯','LIMIT STOP','3〜10秒'],['🃏','HIGH & LOW','5〜40秒'],['🎲','CHINCHIRO BATTLE','10〜20秒'],['🏇','CHIMU CUP','15〜25秒'],['🎯','DARTS CHALLENGE','約30秒'],['🃏','POKER CHALLENGE','約30秒']];let s={visits:[],active:null,sound:true,bgm:false,volume:50};let storageOK=true;try{const x=localStorage.getItem(KEY);if(x)s=JSON.parse(x)}catch(e){storageOK=false}const included=r=>r.billing===undefined||r.billing==='yes';const rewardTotal=v=>(v.rewards||[]).reduce((a,r)=>a+(included(r)?r.amount:0),0);const status=r=>['MISS','PN'].includes(r.rank)?'対象外':r.billing==='pending'?'確認待ち':included(r)?'会計反映済み':'会計未反映';let busy=false;let page='home',visible=false,admin=false;const app=document.getElementById('app');const money=n=>'¥'+n.toLocaleString('ja-JP');const current=()=>s.active;const total=v=>total11(v);function save(){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){storageOK=false}render()}function go(p){if(busy)return;if(gameState&&!result&&!confirm("ゲームを中断しますか？"))return;const r=page==='treasure'?chests?.[chosen]:result;if(r?.prestigePending){alert('PR抽選または辞退を先に選択してください');return}if(r?.billing==='pending'&&!confirm('会計未反映のまま移動しますか？ 管理者設定から後で反映できます。'))return;stopTimers();page=p;visible=false;result=null;chests=null;chosen=-1;gameState=null;render()}function start(){if(testMode||current()||!confirm('新規来店を開始しますか？'))return;s.active={date:new Date().toISOString(),ext:0,bonus:false,orders:items.map(()=>0),rewards:[]};save()}function end(){if(testMode||busy||!current()||!confirm('来店を終了しますか？'))return;s.visits.push({...current(),ended:new Date().toISOString()});s.active=null;save()}function claim(){if(testMode||!current()||current().bonus)return;current().bonus=true;save()}function adjust(i,d){if(testMode||!current())return;if(i===-1)current().ext=Math.max(0,current().ext+d);else current().orders[i]=Math.max(0,current().orders[i]+d);save()}async function unlock(){if(busy)return;const p=prompt('管理者PIN');if(p===null)return;try{if(await verifyPin(p)){admin=true;go('admin')}else alert('PINが違います')}catch(e){alert('PIN認証に失敗しました')}}function controls(i,n){return `<button onclick="adjust(${i},-1)" ${n&&!testMode?'':'disabled'}>−</button><b>${n}</b><button onclick="adjust(${i},1)" ${testMode?'disabled':''}>＋</button>`}function render(){const v=current();let h='<header><small>✦ CHIMU LAND ✦</small><h1>CHIMU LAND</h1><small>EXCLUSIVE GAME PARK · Ver.1.1.1</small></header>';if(testMode)h+='<section class="testbanner">TEST MODE／テストモード<br>会計・履歴に反映されません</section>';if(!storageOK)h+='<section class="notice">保存機能が利用できません。再起動でデータが消える可能性があります。</section>';if(page==='home'){h+='<p><button class="wide" onclick="openTitle11()">タイトルへ戻る</button></p>';h+=bonusUI112(v)+`<h3>SELECT GAME</h3><div class="grid">${games.map((g,i)=>`<div class="tile" ${i<12?`role="button" tabindex="0" onclick="go('${['daily','weekly','treasure','slot','bomb','scratch','limit','highlow','chinchiro','race','darts','poker'][i]}')"`:''}><div class="emoji">${g[0]}</div><b>${g[1]}</b><div class="jp">${jp[i]}</div><small>${g[2]} · ${i<12?"PLAY":"準備中"}</small></div>`).join('')}</div>${(s.eventMode&&s.eventMode!=='off')||testMode?`<h3>EVENT GAME</h3><div class="tile eventtile" role="button" onclick="go('festival')"><div class="emoji">🎲</div><b>DICE FESTIVAL</b><div class="jp">ダイスフェスティバル</div><small>${s.eventMode==='super'?'SUPER EVENT':'EVENT'} · 5〜10秒</small></div>`:''}${homeMemo11()}<h3>TOOLS</h3><div class="tile" role="button" tabindex="0" onclick="go('schedule')"><div class="emoji">📅</div><b>VISIT SCHEDULE</b><div class="jp">来店予定表</div></div><div class="tile" role="button" onclick="go('dice')"><div class="emoji">🎲</div><b>DICE ROLL</b><div class="jp">ダイス</div><small>景品・会計なし</small></div><section><div class="row"><span>現在のお会計</span><button onclick="visible=!visible;render()">${visible?'非表示':'表示'}</button></div><div class="price">${visible?money(total(v)):'¥ •••••'}</div>${pendingLines11(v).length?'<small>金額未入力の注文あり</small>':''}</section>`}else if(page==='daily'||page==='weekly'){h+=dailyView()}else if(page==='treasure'){h+=treasureView()}else if(page==='dice'){h+=diceView()}else if(page==='race'){h+=raceView()}else if(page==='festival'){h+=festivalView()}else if(['slot','bomb','scratch','limit','highlow','chinchiro'].includes(page)){h+=extraView()}else if(page==='darts'||page==='poker'){h+=new13View()}else if(page==='prizes'){h+='<h2>景品一覧</h2>'+prizeList(false)}else if(page==='schedule'){h+=scheduleView112()}else if(page==='history'&&historyTab112==='event'){h+=historyNav112()+eventHistory112()}else if(page==='history'){h+=historyNav112();const all=[...s.visits,...(v?[v]:[])];h+=`<section><div class="row"><span>累計来店回数：${all.length}回</span><button onclick="historyMoney11=!historyMoney11;render()">${historyMoney11?'金額非表示':'金額表示'}</button></div><div class="row"><span>累計会計金額</span><button onclick="cumulativeMoney11=!cumulativeMoney11;render()">${cumulativeMoney11?'非表示':'表示'}</button></div><div class="price">${cumulativeMoney11?money(s.visits.reduce((sum,x)=>sum+total(x),0)):'¥ •••••'}</div><small>退店済みの来店分</small></section>`+all.slice().reverse().map((x,i)=>`<section><small>${new Date(x.date).toLocaleString('ja-JP')}</small><p>${x.bonus?'ログインボーナス：チェキ＋1・ドリンク＋1':'ログインボーナス：未受取'}</p>${(x.rewards||[]).map(r=>`<p>${r.rank} · ${rewardName(r)}<br><small>${status(r)}</small></p>`).join('')}${memoUI11(v&&i===0?-1:all.length-1-i,'来店メモ')}${visitDetails11(x,historyMoney11)}</section>`).join('')}else if(page==='admin'&&admin){h+=`<h2>管理者設定</h2><section><div class="row"><span>TEST MODE<br><small>テストモード</small></span><button onclick="toggleTest()">${testMode?'ON':'OFF'}</button></div><small>ON中はゲーム結果を保存・加算しません。</small></section><section><h3>EVENT MODE</h3><div class="jp">イベント公開設定</div><select onchange="setEvent(this.value)">${[['off','OFF（非公開）'],['normal','EVENT'],['super','SUPER EVENT']].map(([k,v])=>`<option value="${k}" ${(s.eventMode||'off')===k?'selected':''}>${v}</option>`).join('')}</select><p><small>SUPER EVENTのみD100が出現。テスト中は通常イベントを試せます。</small></p></section><section><div class="row"><span>累計来店回数</span><b>${s.visits.length+(v?1:0)}回</b></div><button class="gold wide" onclick="${v?'end()':'start()'}" ${testMode?'disabled':''}>${v?'来店終了':'新規来店開始'}</button></section>`;if(v)h+=adminBillUI11(v)+rewardAdmin11(v);h+=`<section><h3>サウンド設定</h3><div class="row">効果音 <button onclick="s.sound=!s.sound;save();tone(660)">${s.sound?'ON':'OFF'}</button></div><div class="row">BGM <button onclick="s.bgm=!s.bgm;save();syncMusic()">${s.bgm?'ON':'OFF'}</button></div><div class="row"><button onclick="previewSound()">効果音試聴</button><button onclick="previewMusic()">BGM試聴</button></div>音量 ${s.volume}%<input type="range" min="0" max="100" value="${s.volume}" onchange="s.volume=Number(this.value);save();syncMusic()"></section><section><button onclick="backup()">バックアップ出力</button><p><button onclick="restoreFile()">バックアップ復元</button> <button onclick="changePin()">PIN変更</button></p><small>復元は現在のデータを置き換えます。PINは保持されます。</small><p><button class="wide dangerbtn" onclick="resetVisits()" ${testMode?'disabled':''}>来店データリセット</button></p><small>来店・会計・履歴のみ削除。設定は維持します。TEST MODE OFFで実行可能。</small></section><button class="wide" onclick="admin=false;go('home')">管理者画面を閉じる</button>`}if(page==='admin'&&admin)h=h.replace('<button class="wide" onclick="admin=false;go(\'home\')">管理者画面を閉じる</button>',settingsUI()+'<button class="wide" onclick="admin=false;go(\'home\')">管理者画面を閉じる</button>');if(['daily','weekly','treasure','slot','bomb','scratch','limit','highlow','chinchiro','race','festival','darts','poker'].includes(page))h=h.replace('</header>','</header><button class="wide" onclick="showPrizes()">景品一覧を見る</button>');if(['poker','chinchiro'].includes(page))h=h.replace('</header>','</header><button class="wide" onclick="showRoleGuide11()" '+(busy?'disabled':'')+'>役一覧を見る</button>');if(rules13[page])h=h.replace('</header>','</header><details class="rules13" '+(rulesOpen?'open':'')+' ontoggle="rulesOpen=this.open"><summary>遊び方・獲得条件</summary>'+rules13[page]()+ '</details>');app.innerHTML=h;document.getElementById('nav').innerHTML=`<button onclick="admin=false;go('home')"${page==='home'?' aria-current="page"':''}>ホーム</button><button onclick="admin=false;go('prizes')"${page==='prizes'?' aria-current="page"':''}>景品一覧</button><button onclick="admin=false;go('schedule')"${page==='schedule'?' aria-current="page"':''}>予定表</button><button onclick="admin=false;go('history')"${page==='history'?' aria-current="page"':''}>履歴</button><button onclick="unlock()"${page==='admin'?' aria-current="page"':''}>管理者設定</button>`}const ranks=['MISS','N','R','SR','SSR','UR','LR','SSSR','PR','PN'],rates=[27,45,20,5,2,.8,.2],pool=[[["ハズレ",0]],[["片面チェキ＋1",1000],["両面チェキ＋1",1100],["デコチェキ＋1",1300],["ドリンク＋1",1000],["料理＋1",1000]],[["チェキ＋2",2000],["チェキ＋3",3000],["選べる景品＋2",2000],["選べる景品＋3",3000]],[["チェキ＋4",4000],["チェキ＋5",5000],["チェキ＋6",6000],["選べる景品＋4",4000],["選べる景品＋5",5000],["選べる景品＋6",6000]],[["ボトル小",8800]],[["ボトル中",17600]],[["ボトル大",33000]],[["チェキ＋10",10000],["チェキ＋12",12000],["選べる景品＋10",10000],["選べる景品＋12",12000]],[["ボトル大×2",66000],["ボトル大＋中",50600],["ボトル大＋小",41800],["ボトル大＋チェキ10",43000]],[["ペナルティ",0]]];const segments=[[1,0],[0,0],[2,0],[1,1],[4,0],[1,2],[0,0],[3,0],[1,0],[5,0],[2,1],[1,1],[0,0],[4,1],[1,2],[3,1],[1,0],[0,0],[6,0],[2,2]];const weeklySegments=[[1,0],[2,0],[3,0],[1,1],[4,0],[2,1],[1,2],[5,0],[2,2],[3,1],[1,0],[2,0],[4,1],[1,1],[2,1],[6,0],[1,2],[3,0],[2,2],[4,0]];const wheelSegments=()=>customWheel();let result=null,chests=null,chosen=-1;function draw(rates){rates=page==='slot'&&rates?rates:s.prob?.[page]||probDefaults[page];let x=(fair(1000000)-1)/10000,k=0;while(k<rates.length-1&&x>=rates[k])x-=rates[k++];return rankReward(k)}
+</style>
+<style>
+.history-tabs112{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.history-tabs112 button{padding:12px 6px;min-width:0}
+.stats-controls113,.stats-metrics113{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stats-metrics113>div{border:1px solid #35445d;border-radius:10px;padding:13px;display:grid;gap:5px}
+.stats-metrics113 b{color:#f5d58d;font-size:1.3rem}
+.stats-scroll113{overflow-x:auto;margin:12px 0;border:1px solid #35445d;border-radius:8px}
+.stats-table113{border-collapse:collapse;width:100%;font-size:.87rem}
+.stats-table113 td,.stats-table113 th{padding:9px 6px;text-align:right;border-bottom:1px solid #35445d;white-space:nowrap}
+.stats-table113 th{color:#aebbd0;font-size:.76rem;font-weight:600}
+.stats-table113 tr:last-child td{border-bottom:0}
+.stats-table113 th:first-child,.stats-table113 td:first-child{text-align:left;white-space:normal;min-width:75px}
+.stats-table113 .stats-name113{color:#f5d58d}
+.stats-day113{padding:10px 0;border-bottom:1px solid #35445d}.stats-day113 p{margin:6px 0}
+.stats-note113{display:block;margin:4px 0}
+.budget-title113{margin-top:10px!important;background:#1e2d44!important;color:#f5d58d!important}
+
+.cheki-switch114{margin:10px 0}
+.cheki-switch114 button{font-size:.88rem;padding:12px 4px;min-width:0}
+.cheki-filters114{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px}
+.cheki-filters114 select{font-size:.86rem;width:100%;min-width:0;padding:10px 6px}
+.cheki-matrix-section114{padding-left:10px;padding-right:10px}
+.cheki-table114{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.83rem;text-align:center;font-variant-numeric:tabular-nums;line-height:1.3}
+.cheki-table114 th,.cheki-table114 td{padding:10px 2px;border-bottom:1px solid #34445c;overflow-wrap:anywhere}
+.cheki-table114 thead th{font-size:.72rem;color:#b5c0d1;font-weight:700;background:#101a2a}
+.cheki-table114 th:first-child{width:22%;text-align:left;padding-left:7px;color:#f2d58b}
+.cheki-table114 tbody th{font-size:.78rem;font-weight:600}
+.cheki-table114 td{color:#9daabd}
+.cheki-table114 .hascount114{color:#f3f5fa;font-weight:700}
+.cheki-table114 tr:nth-child(even){background:#18253a}
+.cheki-table114 tfoot{background:#23324a;color:#f5d58d;font-weight:700;border-top:2px solid #a88a4c}
+.cheki-table114 tfoot td{color:#f5d58d}
+.cheki-table114 .unavailable114{color:#8897aa}
+.cheki-wide114{table-layout:auto;min-width:480px}
+.cheki-type-fields114{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.cheki-type-fields114 label{min-width:0}
+.cheki-type-fields114 input{min-width:0;width:100%;padding:10px 5px}
+</style>
+<style>.receipt115{color:#a9d8ef}.absence115{color:#a9b5c9}.rest-note116{display:block;color:#a9b5c9;font-size:10px;margin-top:2px}.cheki-table114 td{white-space:normal;overflow-wrap:anywhere;font-size:.79rem}.cheki-table114 th:first-child{width:18%}.ext115{border-top:1px solid #35445d;margin:12px 0;padding-top:10px}.self-edit115{margin-top:10px}.sns-preview115 img{max-width:100%;height:auto}</style><script>
+let testMode=false;let gameState=null;let diceCount=1,diceSides=[6,6,6],diceResult=[];const jp=['デイリールーレット','ウィークリールーレット','宝箱ガチャ','スロットマシン','爆弾解除','スクラッチくじ','ギリギリストップ','ハイ＆ロー','チンチロ対決','ちむカップ','ダーツチャレンジ','ポーカーチャレンジ'];const canPlay=()=>testMode||!!current();const DEV11=false;const KEY='chimu-land-v01';const items=['片面チェキ','キャストドリンク','料理','ボトル小','ボトル中','ボトル大','両面チェキ','デコチェキ'],prices=[1000,1000,1000,8800,17600,33000,1100,1300];const games=[['🎡','DAILY ROULETTE','約5秒'],['👑','WEEKLY ROULETTE','約5秒'],['🎁','TREASURE GACHA','5〜10秒'],['🎰','SLOT MACHINE','5〜30秒'],['💣','BOMB DEFUSE','15〜30秒'],['🎫','SCRATCH','5〜10秒'],['🎯','LIMIT STOP','3〜10秒'],['🃏','HIGH & LOW','5〜40秒'],['🎲','CHINCHIRO BATTLE','10〜20秒'],['🏇','CHIMU CUP','15〜25秒'],['🎯','DARTS CHALLENGE','約30秒'],['🃏','POKER CHALLENGE','約30秒']];let s={visits:[],active:null,sound:true,bgm:false,volume:50};let storageOK=true;try{const x=localStorage.getItem(KEY);if(x)s=JSON.parse(x)}catch(e){storageOK=false}const included=r=>r.billing===undefined||r.billing==='yes';const rewardTotal=v=>(v.rewards||[]).reduce((a,r)=>a+(included(r)?r.amount:0),0);const status=r=>['MISS','PN'].includes(r.rank)?'対象外':r.billing==='pending'?'確認待ち':included(r)?'会計反映済み':'会計未反映';let busy=false;let page='home',visible=false,admin=false;const app=document.getElementById('app');const money=n=>'¥'+n.toLocaleString('ja-JP');const current=()=>s.active;const total=v=>total11(v);function save(){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){storageOK=false}render()}function go(p){if(busy)return;if(gameState&&!result&&!confirm("ゲームを中断しますか？"))return;const r=page==='treasure'?chests?.[chosen]:result;if(r?.prestigePending){alert('PR抽選または辞退を先に選択してください');return}if(r?.billing==='pending'&&!confirm('会計未反映のまま移動しますか？ 管理者設定から後で反映できます。'))return;stopTimers();page=p;visible=false;result=null;chests=null;chosen=-1;gameState=null;render()}function start(){if(testMode||current()||!confirm('新規来店を開始しますか？'))return;s.active={date:new Date().toISOString(),ext:0,bonus:false,orders:items.map(()=>0),rewards:[]};save()}function end(){if(testMode||busy||!current()||!confirm('来店を終了しますか？'))return;s.visits.push({...current(),ended:new Date().toISOString()});s.active=null;save()}function claim(){if(testMode||!current()||current().bonus)return;current().bonus=true;save()}function adjust(i,d){if(testMode||!current())return;if(i===-1)current().ext=Math.max(0,current().ext+d);else current().orders[i]=Math.max(0,current().orders[i]+d);save()}async function unlock(){if(busy)return;const p=prompt('管理者PIN');if(p===null)return;try{if(await verifyPin(p)){admin=true;go('admin')}else alert('PINが違います')}catch(e){alert('PIN認証に失敗しました')}}function controls(i,n){return `<button onclick="adjust(${i},-1)" ${n&&!testMode?'':'disabled'}>−</button><b>${n}</b><button onclick="adjust(${i},1)" ${testMode?'disabled':''}>＋</button>`}function render(){const v=current();let h='<header><small>✦ CHIMU LAND ✦</small><h1>CHIMU LAND</h1><small>EXCLUSIVE GAME PARK · Ver.1.1.2</small></header>';if(testMode)h+='<section class="testbanner">TEST MODE／テストモード<br>会計・履歴に反映されません</section>';if(!storageOK)h+='<section class="notice">保存機能が利用できません。再起動でデータが消える可能性があります。</section>';if(page==='home'){h+='<p><button class="wide" onclick="openTitle11()">タイトルへ戻る</button></p>';h+=bonusUI112(v)+`<h3>SELECT GAME</h3><div class="grid">${games.map((g,i)=>`<div class="tile" ${i<12?`role="button" tabindex="0" onclick="go('${['daily','weekly','treasure','slot','bomb','scratch','limit','highlow','chinchiro','race','darts','poker'][i]}')"`:''}><div class="emoji">${g[0]}</div><b>${g[1]}</b><div class="jp">${jp[i]}</div><small>${g[2]} · ${i<12?"PLAY":"準備中"}</small></div>`).join('')}</div>${(s.eventMode&&s.eventMode!=='off')||testMode?`<h3>EVENT GAME</h3><div class="tile eventtile" role="button" onclick="go('festival')"><div class="emoji">🎲</div><b>DICE FESTIVAL</b><div class="jp">ダイスフェスティバル</div><small>${s.eventMode==='super'?'SUPER EVENT':'EVENT'} · 5〜10秒</small></div>`:''}${homeMemo11()}<h3>TOOLS</h3><div class="tile" role="button" tabindex="0" onclick="go('budget')"><div class="emoji">🧾</div><b>BUDGET SIMULATOR</b><div class="jp">予算シミュレーター</div></div><div class="tile" role="button" tabindex="0" onclick="go('schedule')"><div class="emoji">📅</div><b>VISIT SCHEDULE</b><div class="jp">来店予定表</div></div><div class="tile" role="button" onclick="go('dice')"><div class="emoji">🎲</div><b>DICE ROLL</b><div class="jp">ダイス</div><small>景品・会計なし</small></div><section><div class="row"><span>現在のお会計</span><button onclick="visible=!visible;render()">${visible?'非表示':'表示'}</button></div><div class="price">${visible?money(total(v)):'¥ •••••'}</div>${pendingLines11(v).length?'<small>金額未入力の注文あり</small>':''}</section>`}else if(page==='daily'||page==='weekly'){h+=dailyView()}else if(page==='treasure'){h+=treasureView()}else if(page==='dice'){h+=diceView()}else if(page==='race'){h+=raceView()}else if(page==='festival'){h+=festivalView()}else if(['slot','bomb','scratch','limit','highlow','chinchiro'].includes(page)){h+=extraView()}else if(page==='darts'||page==='poker'){h+=new13View()}else if(page==='prizes'){h+='<h2>景品一覧</h2>'+prizeList(false)}else if(page==='budget'){h+=budgetUI113()}else if(page==='schedule'){h+=scheduleView112()}else if(page==='history'&&historyTab112==='records'){h+=historyNav112()+visitRecordView113()}else if(page==='history'&&historyTab112==='cheki'){h+=historyNav112()+chekiRecordView113()}else if(page==='history'&&historyTab112==='event'){h+=historyNav112()+eventHistory112()}else if(page==='history'){h+=historyNav112();const all=[...s.visits,...(v?[v]:[])];h+=`<section><div class="row"><span>累計来店回数：${all.length}回</span><button onclick="historyMoney11=!historyMoney11;render()">${historyMoney11?'金額非表示':'金額表示'}</button></div><div class="row"><span>累計会計金額</span><button onclick="cumulativeMoney11=!cumulativeMoney11;render()">${cumulativeMoney11?'非表示':'表示'}</button></div><div class="price">${cumulativeMoney11?money(s.visits.reduce((sum,x)=>sum+total(x),0)):'¥ •••••'}</div><small>退店済みの来店分</small></section>`+all.slice().reverse().map((x,i)=>`<section><small>${new Date(x.date).toLocaleString('ja-JP')}</small><p>${x.bonus?'ログインボーナス：チェキ＋1・ドリンク＋1':'ログインボーナス：未受取'}</p>${(x.rewards||[]).map(r=>`<p>${r.rank} · ${rewardName(r)}<br><small>${status(r)}</small></p>`).join('')}${memoUI11(v&&i===0?-1:all.length-1-i,'来店メモ')}${visitDetails11(x,historyMoney11)}</section>`).join('')}else if(page==='admin'&&admin){h+=`<h2>管理者設定</h2><section><div class="row"><span>TEST MODE<br><small>テストモード</small></span><button onclick="toggleTest()">${testMode?'ON':'OFF'}</button></div><small>ON中はゲーム結果を保存・加算しません。</small></section><section><h3>EVENT MODE</h3><div class="jp">イベント公開設定</div><select onchange="setEvent(this.value)">${[['off','OFF（非公開）'],['normal','EVENT'],['super','SUPER EVENT']].map(([k,v])=>`<option value="${k}" ${(s.eventMode||'off')===k?'selected':''}>${v}</option>`).join('')}</select><p><small>SUPER EVENTのみD100が出現。テスト中は通常イベントを試せます。</small></p></section><section><div class="row"><span>累計来店回数</span><b>${s.visits.length+(v?1:0)}回</b></div><button class="gold wide" onclick="${v?'end()':'start()'}" ${testMode?'disabled':''}>${v?'来店終了':'新規来店開始'}</button></section>`;if(v)h+=adminBillUI11(v)+rewardAdmin11(v);h+=`<section><h3>サウンド設定</h3><div class="row">効果音 <button onclick="s.sound=!s.sound;save();tone(660)">${s.sound?'ON':'OFF'}</button></div><div class="row">BGM <button onclick="s.bgm=!s.bgm;save();syncMusic()">${s.bgm?'ON':'OFF'}</button></div><div class="row"><button onclick="previewSound()">効果音試聴</button><button onclick="previewMusic()">BGM試聴</button></div>音量 ${s.volume}%<input type="range" min="0" max="100" value="${s.volume}" onchange="s.volume=Number(this.value);save();syncMusic()"></section><section><button onclick="backup()">バックアップ出力</button><p><button onclick="restoreFile()">バックアップ復元</button> <button onclick="changePin()">PIN変更</button></p><small>復元は現在のデータを置き換えます。PINは保持されます。</small><p><button class="wide dangerbtn" onclick="resetVisits()" ${testMode?'disabled':''}>来店データリセット</button></p><small>来店・会計・履歴のみ削除。設定は維持します。TEST MODE OFFで実行可能。</small></section><button class="wide" onclick="admin=false;go('home')">管理者画面を閉じる</button>`}if(page==='admin'&&admin)h=h.replace('<button class="wide" onclick="admin=false;go(\'home\')">管理者画面を閉じる</button>',settingsUI()+'<button class="wide" onclick="admin=false;go(\'home\')">管理者画面を閉じる</button>');if(['daily','weekly','treasure','slot','bomb','scratch','limit','highlow','chinchiro','race','festival','darts','poker'].includes(page))h=h.replace('</header>','</header><button class="wide" onclick="showPrizes()">景品一覧を見る</button>');if(['poker','chinchiro'].includes(page))h=h.replace('</header>','</header><button class="wide" onclick="showRoleGuide11()" '+(busy?'disabled':'')+'>役一覧を見る</button>');if(rules13[page])h=h.replace('</header>','</header><details class="rules13" '+(rulesOpen?'open':'')+' ontoggle="rulesOpen=this.open"><summary>遊び方・獲得条件</summary>'+rules13[page]()+ '</details>');app.innerHTML=h;document.getElementById('nav').innerHTML=`<button onclick="admin=false;go('home')"${page==='home'?' aria-current="page"':''}>ホーム</button><button onclick="admin=false;go('prizes')"${page==='prizes'?' aria-current="page"':''}>景品一覧</button><button onclick="admin=false;go('schedule')"${page==='schedule'?' aria-current="page"':''}>予定表</button><button onclick="admin=false;go('history')"${page==='history'?' aria-current="page"':''}>履歴</button><button onclick="unlock()"${page==='admin'?' aria-current="page"':''}>管理者設定</button>`}const ranks=['MISS','N','R','SR','SSR','UR','LR','SSSR','PR','PN'],rates=[27,45,20,5,2,.8,.2],pool=[[["ハズレ",0]],[["片面チェキ＋1",1000],["両面チェキ＋1",1100],["デコチェキ＋1",1300],["ドリンク＋1",1000],["料理＋1",1000]],[["チェキ＋2",2000],["チェキ＋3",3000],["選べる景品＋2",2000],["選べる景品＋3",3000]],[["チェキ＋4",4000],["チェキ＋5",5000],["チェキ＋6",6000],["選べる景品＋4",4000],["選べる景品＋5",5000],["選べる景品＋6",6000]],[["ボトル小",8800]],[["ボトル中",17600]],[["ボトル大",33000]],[["チェキ＋10",10000],["チェキ＋12",12000],["選べる景品＋10",10000],["選べる景品＋12",12000]],[["ボトル大×2",66000],["ボトル大＋中",50600],["ボトル大＋小",41800],["ボトル大＋チェキ10",43000]],[["ペナルティ",0]]];const segments=[[1,0],[0,0],[2,0],[1,1],[4,0],[1,2],[0,0],[3,0],[1,0],[5,0],[2,1],[1,1],[0,0],[4,1],[1,2],[3,1],[1,0],[0,0],[6,0],[2,2]];const weeklySegments=[[1,0],[2,0],[3,0],[1,1],[4,0],[2,1],[1,2],[5,0],[2,2],[3,1],[1,0],[2,0],[4,1],[1,1],[2,1],[6,0],[1,2],[3,0],[2,2],[4,0]];const wheelSegments=()=>customWheel();let result=null,chests=null,chosen=-1;function draw(rates){rates=page==='slot'&&rates?rates:s.prob?.[page]||probDefaults[page];let x=(fair(1000000)-1)/10000,k=0;while(k<rates.length-1&&x>=rates[k])x-=rates[k++];return rankReward(k)}
 function dailyView(){const colors=rankColors;let wedges=wheelSegments().map(([k,j],i)=>{let step=360/wheelSegments().length,a=(i*step-90-step/2)*Math.PI/180,b=a+step*Math.PI/180,m=(a+b)/2;return `<path d="M150 150 L${150+140*Math.cos(a)} ${150+140*Math.sin(a)} A140 140 0 0 1 ${150+140*Math.cos(b)} ${150+140*Math.sin(b)} Z" fill="${colors[k]}" stroke="#101a2c"/><text x="${150+87*Math.cos(m)}" y="${150+87*Math.sin(m)}" transform="rotate(${m*180/Math.PI+(Math.cos(m)<0?180:0)} ${150+87*Math.cos(m)} ${150+87*Math.sin(m)})" fill="white" font-size="7.5" text-anchor="middle" dominant-baseline="middle">${k===8?"PRESTIGE":pool[k][j][0]}</text>`}).join('');return `<section><h2>${page==='weekly'?'WEEKLY':'DAILY'} ROULETTE</h2><div class="jp">${jp[page==='weekly'?1:0]}</div><p>約5秒・抽選確率は表示区画と異なります。</p><div style="position:relative"><svg viewBox="0 0 300 300" style="width:100%;display:block"><g id="wheel" style="transform-origin:150px 150px">${wedges}</g><path d="M140 0 H160 L150 23 Z" fill="#ffe3a0"/></svg></div><div id="result" aria-live="polite"></div><button id="spin" class="gold wide" onclick="spin()" ${!canPlay()||busy?'disabled':''}>${!canPlay()?'来店開始後にプレイ可能':'SPIN'}</button></section>`}const pickItems=['片面チェキ','キャストドリンク','キャストフード','両面チェキ','後日デコチェキ'],pickPrices=[1000,1000,1000,1100,1300];const isChoice=r=>!!r.pickCount||r.name==='選べる景品＋2';const pickCount=r=>r.pickCount||2;const readyChoice=r=>!r.prestigePending&&(!isChoice(r)||(r.selection||[]).length===pickCount(r));const rewardName=r=>rewardName11(r);
 function initChoice(r){if(r.pickCount)return;const m=r.name.match(/^(チェキ|選べる景品)＋(\d+)(?:（D\d+）)?$/);if(m&&Number(m[2])>=2){r.pickCount=Number(m[2]);r.pickKind=m[1]==='チェキ'?'cheki':'all';r.baseAmount=0;r.selection=[];r.amount=r.pickCount*1000}else if(r.name==='ボトル大＋チェキ10'){r.pickCount=10;r.pickKind='cheki';r.baseAmount=33000;r.selection=[];r.amount=43000}else if(/^チェキ＋1（D\d+）$/.test(r.name)){r.pickCount=1;r.pickKind='cheki';r.baseAmount=0;r.selection=[];r.amount=1000}}
 function updateChoiceAmount(r){if(r.pickCount)r.amount=(r.baseAmount||0)+(r.selection||[]).reduce((a,i)=>a+pickPrices[i],0)+(r.pickCount-(r.selection||[]).length)*1000}
@@ -261,7 +300,7 @@ function previewSound(){audioReady().then(c=>{if(!c)return;const old=s.sound;s.s
 function previewMusic(){clearTimeout(previewTimer);audioReady().then(c=>{if(!c)return;syncMusic(true);previewTimer=setTimeout(()=>syncMusic(),4200)})}
 document.addEventListener('visibilitychange',()=>{if(document.hidden){stopMusic();needsResume=true}else recoverAudio()});window.addEventListener('pageshow',()=>{if(audioCtx)recoverAudio()});
 document.addEventListener('click',e=>{if(!e.target.closest('button,[role=button],select,input')||e.target.closest('.opening'))return;const was=audioCtx?.state==='running';audioReady().then(c=>{if(!c)return;if(!was||needsResume||(s.bgm&&!musicTimer))syncMusic();if(e.target.closest('button,[role=button]'))tone()})},true);
-function opening(){const el=document.createElement('div');el.className='opening';el.innerHTML='<div class="star">✦</div><small>EXCLUSIVE GAME PARK</small><h1>CHIMU LAND</h1><p>ちむランドにようこそ</p><button class="gold" type="button">ENTER</button><small style="margin-top:20px">Ver.1.1.1</small>';el.querySelector('button').onclick=()=>{audioReady().then(c=>{if(c){cue('enter');syncMusic()}});el.remove()};document.body.append(el)}
+function opening(){const el=document.createElement('div');el.className='opening';el.innerHTML='<div class="star">✦</div><small>EXCLUSIVE GAME PARK</small><h1>CHIMU LAND</h1><p>ちむランドにようこそ</p><button class="gold" type="button">ENTER</button><small style="margin-top:20px">Ver.1.1.2</small>';el.querySelector('button').onclick=()=>{audioReady().then(c=>{if(c){cue('enter');syncMusic()}});el.remove()};document.body.append(el)}
 
 if(!s.horseNames){s.horseNames=[...defaultHorses];persist()}
 migrate11(s);applySettings();persist();
@@ -550,7 +589,7 @@ function legacyToActive11(v,config=billConfig11()){
 }
 function billForCurrent11(){const v=current();if(!v)return null;if(!v.bill11)legacyToActive11(v);return v.bill11}
 function chargeTotal11(v){const b=v.bill11;if(!b)return 1500*(1+v.ext);if(b.legacy)return b.legacyBase+(b.mode==='birthday'?0:b.chargeUnit*Math.max(0,v.ext-b.legacyExt));return b.chargeUnit*(b.mode==='birthday'?0:Math.max(0,v.ext)+(b.mode==='normal'?1:0))}
-function total11(v){if(!v)return 0;if(!v.bill11)return 1500+v.ext*1500+(v.bonus?2000:0)+v.orders.reduce((a,n,i)=>a+n*prices[i],0)+rewardTotal(v);const b=v.bill11;return chargeTotal11(v)+(b.initialDrink?lineSum11([b.initialDrink]):0)+lineSum11(b.lines)+(v.bonus?lineSum11(b.bonusLines):0)+rewardTotal(v)}
+function total11(v){if(!v)return 0;if(!v.bill11)return 1500+v.ext*1500+(v.bonus?2000:0)+v.orders.reduce((a,n,i)=>a+n*prices[i],0)+rewardTotal(v);const b=v.bill11;return chargeTotal11(v)+(b.initialDrink?lineSum11([b.initialDrink]):0)+lineSum11(b.lines)+lineSum11(extensionLines115(b))+(v.bonus?lineSum11(b.bonusLines):0)+rewardTotal(v)}
 function pendingLines11(v){if(!v?.bill11)return [];const b=v.bill11,out=[];for(const l of b.lines)if(l.pending)out.push({l,source:'order'});if(b.initialDrink?.pending)out.push({l:b.initialDrink,source:'initial'});for(const r of v.rewards||[])if(included(r))for(const l of r.billLines11||[])if(l.pending)out.push({l,r,source:'reward'});return out}
 function visitWritable11(){return !!current()&&settingsWritable11()}
 function persistEdit11(mut){const before=copy11(s);mut();if(!validBackup(s)){s=before;alert('入力内容が保存可能な範囲を超えています。変更は取り消しました。');return false}if(!storeNew11()){s=before;alert('保存できませんでした。変更は取り消しました。');return false}render();return true}
@@ -612,15 +651,16 @@ function orderDialog11(cat){
  const choose=food?'':(!menu.length&&!custom?'<p>表示できるメニューがありません。</p>':'<label>商品<select id="menu11">'+menu.map(m=>'<option value="'+m.id+'">'+esc11(m.name)+' · '+money(price11(m))+'</option>').join('')+(custom?'<option value="custom">自由入力</option>':'')+'</select></label>');
  if(!food&&!custom&&!menu.length){alert('メニュー編集で追加してください。');return}
  const fields=food?'<label>フード本体（任意の商品名）<input id="name11" maxlength="80" placeholder="キャストフード"></label><label>フード代（未入力でも追加可）'+fieldPrice11('price11')+taxSelect11('taxkind11')+'</label>':custom?'<div id="custom11"><label>商品名<input id="name11" maxlength="80" placeholder="イベント限定メニュー"></label><label>価格（空欄＝退店時入力）'+fieldPrice11('price11')+taxSelect11('taxkind11')+'</label><label class="row">キャストフード基本料を追加<input id="foodextra11" type="checkbox"></label></div>':'';
- const d=editor(billCategoryNames11[cat]+'／注文追加',choose+fields+'<label>数量<input id="qty11" type="number" inputmode="numeric" min="1" max="100" value="1"></label>'+(cat==='drink'?'':castPicker11()),'未入力の価格は退店時に確定できます。',e=>{
+ const d=editor(billCategoryNames11[cat]+'／注文追加',choose+fields+'<label>'+(cat==='cheki'?'撮影枚数':'数量')+'<input id="qty11" type="number" inputmode="numeric" min="1" max="100" value="1"></label>'+(['drink','selffood'].includes(cat)?'':castPicker11())+(cat==='cheki'?'<p id="photoTotal113" class="notice"></p>':''),cat==='cheki'?'数量は実際に撮影する枚数です。選択人数分の料金を計算します。':'未入力の価格は退店時に確定できます。',e=>{
  if(!visitWritable11())return false;const qty=orderQty11(e);if(!Number.isInteger(qty)||qty<1||qty>100){alert('数量は1〜100の整数で入力してください');return false}
- const cs=cat==='drink'?[]:castRead11(e);if(cs.length>20||(!['drink','event','other'].includes(cat)&&!cs.length)){alert('対象キャストを選択してください');return false}
+ const cs=['drink','selffood'].includes(cat)?[]:castRead11(e);if(cs.length>20||(!['drink','selffood','event','other'].includes(cat)&&!cs.length)){alert('対象キャストを選択してください');return false}
  const id=food?'custom':e.querySelector('#menu11').value;let lines=[];
- if(id!=='custom'){const m=menu.find(m=>m.id===id);if(!m)return false;lines=[catalogLine11(id,qty,cs,cfg)]}
+ if(id!=='custom'){const m=menu.find(m=>m.id===id);if(!m)return false;if(m.category==='cheki'&&!int11(price11(m,cfg.tax)*cs.length,20000000)){alert('金額が上限を超えています');return false}lines=[catalogLine11(id,qty,cs,cfg)]}
  else {const name=e.querySelector('#name11').value.trim()||(food?'キャストフード':'');const raw=e.querySelector('#price11').value,kind=e.querySelector('#taxkind11').value,pending=raw==='';if(!nonempty11(name,80)||(!pending&&!moneyInput11(raw))){alert('商品名・金額を確認してください');return false}
  const extra=food||!!e.querySelector('#foodextra11')?.checked,base=extra?price11(cfg.food,cfg.tax):0,unit=base+(pending?0:taxPrice11(Number(raw),kind,cfg.tax));lines=pending?Array.from({length:qty},()=>newLine11(name,1,unit,cs,{pending:true,surcharge:base,category:cat,taxRate:cfg.tax})): [newLine11(name,qty,unit,cs,{surcharge:base,category:cat,taxRate:cfg.tax})]}
  const b=billForCurrent11();if(b.lines.length+lines.length>2000){alert('注文数が上限です');return false}return persistEdit11(()=>b.lines.push(...lines))
  });
+ if(cat==='cheki')photoNewPreview113(d,cfg);
  if(custom&&!food){const sel=d.querySelector('#menu11'),box=d.querySelector('#custom11');box.hidden=sel.value!=='custom';sel.onchange=()=>box.hidden=sel.value!=='custom'}
 }
 function lineDetail11(l,showMoney=true){return '<span>'+esc11(l.name)+' ×'+l.qty+'<br><small>'+castLabel11(l.casts)+(l.pending?' · 金額未入力':'')+(showMoney?' · '+money(l.unit*l.qty)+(l.pending?'（確定分のみ）':''):'')+'</small></span>'}
@@ -636,9 +676,9 @@ function changeOrderQty11(id,d){if(!visitWritable11()||![-1,1].includes(d))retur
 function adminBillUI11(v){
  const b=billForCurrent11(),pending=pendingLines11(v),locked=testMode?'disabled':'';
  const row=(name,amount)=>'<div class="row"><span>'+name+'</span><b>'+money(amount)+'</b></div>';
- return '<section><h3>会計管理</h3><div class="price">'+money(total(v))+'</div>'+(pending.length?'<p class="notice">未入力 '+pending.length+'件 · 確定分のみ表示</p>':'')+'<p class="muted">'+chargeLabels11[b.mode]+'</p>'+row(b.legacy?'旧料金・追加チャージ':'チャージ合計',chargeTotal11(v))+'<div class="orderrow"><span>延長 '+money(b.mode==='birthday'?0:b.chargeUnit)+'/h</span><button onclick="adjust(-1,-1)" '+(v.ext>b.legacyExt&&!testMode?'':'disabled')+'>−</button><b>'+v.ext+'</b><button onclick="adjust(-1,1)" '+locked+'>＋</button></div>'+row('初回ドリンク '+(b.initialDrink?esc11(b.initialDrink.name):''),b.initialDrink?.unit||0)+'<button class="wide" onclick="editVisitCharge11()" '+locked+'>チャージ特典・初回ドリンク設定</button>'+row('ログインボーナス',v.bonus?lineSum11(b.bonusLines):0)+row('ゲーム獲得景品',rewardTotal(v))+row('追加注文',lineSum11(b.lines))+'</section><section><h3>ORDER <small>注文追加</small></h3><div class="bill-categories11">'+billCategories11.map(cat=>'<button onclick="orderDialog11(\''+cat+'\')" '+locked+'>'+billCategoryNames11[cat]+'</button>').join('')+'</div>'+b.lines.map(l=>'<div class="bill-order11">'+lineDetail11(l)+'<div class="bill-buttons11"><button onclick="changeOrderQty11(\''+l.id+'\',-1)" '+locked+'>−</button><button onclick="changeOrderQty11(\''+l.id+'\',1)" '+locked+'>＋</button><button onclick="editOrder11(\''+l.id+'\')" '+locked+'>編集</button></div></div>').join('')+'</section>'+(pending.length?'<section><h3>未入力の注文（'+pending.length+'件）</h3><button class="gold wide" onclick="settlePending11(false)" '+locked+'>金額を入力する</button></section>':'')+castSummary11(v,true);
+ return '<section><h3>会計管理</h3><div class="price">'+money(total(v))+'</div>'+(pending.length?'<p class="notice">未入力 '+pending.length+'件 · 確定分のみ表示</p>':'')+'<p class="muted">'+chargeLabels11[b.mode]+'</p>'+row(b.legacy?'旧料金・追加チャージ':'チャージ合計',chargeTotal11(v))+'<div class="orderrow"><span>延長 '+money(b.mode==='birthday'?0:b.chargeUnit)+'/h</span><button onclick="adjust(-1,-1)" '+(v.ext>b.legacyExt&&!testMode?'':'disabled')+'>−</button><b>'+v.ext+'</b><button onclick="adjust(-1,1)" '+locked+'>＋</button></div>'+extensionUI115(v)+row('初回注文 '+(b.initialDrink?esc11(b.initialDrink.name):''),b.initialDrink?.unit||0)+'<button class="wide" onclick="editVisitCharge11()" '+locked+'>チャージ特典・初回注文設定</button>'+row('ログインボーナス',v.bonus?lineSum11(b.bonusLines):0)+row('ゲーム獲得景品',rewardTotal(v))+row('追加注文',lineSum11(b.lines))+'</section><section><h3>ORDER <small>注文追加</small></h3><div class="bill-categories11">'+billCategories11.map(cat=>'<button onclick="orderDialog11(\''+cat+'\')" '+locked+'>'+billCategoryNames11[cat]+'</button>').join('')+'</div>'+b.lines.map(l=>'<div class="bill-order11">'+lineDetail11(l)+'<div class="bill-buttons11"><button onclick="changeOrderQty11(\''+l.id+'\',-1)" '+locked+'>−</button><button onclick="changeOrderQty11(\''+l.id+'\',1)" '+locked+'>＋</button><button onclick="editOrder11(\''+l.id+'\')" '+locked+'>編集</button></div></div>').join('')+'</section>'+(pending.length?'<section><h3>未入力の注文（'+pending.length+'件）</h3><button class="gold wide" onclick="settlePending11(false)" '+locked+'>金額を入力する</button></section>':'')+castSummary11(v,true);
 }
-function allVisitLines11(v){if(!v?.bill11)return [];return [...(v.bill11.initialDrink?[v.bill11.initialDrink]:[]),...v.bill11.lines,...(v.bonus?v.bill11.bonusLines:[]),...v.rewards.filter(included).flatMap(r=>r.billLines11||[])]}
+function allVisitLines11(v){if(!v?.bill11)return [];return [...(v.bill11.initialDrink?[v.bill11.initialDrink]:[]),...v.bill11.lines,...extensionLines115(v.bill11),...(v.bonus?v.bill11.bonusLines:[]),...v.rewards.filter(included).flatMap(r=>r.billLines11||[])]}
 function castSummary11(v,showMoney=false){
  const lines=allVisitLines11(v),groups=new Map();if(v?.bill11)lines.unshift({name:v.bill11.legacy?'旧基本料金・追加チャージ':'チャージ合計',qty:1,unit:chargeTotal11(v),casts:[],pending:false});for(const l of lines){const key=l.casts.map(c=>c.id).sort().join('|')||'own';if(!groups.has(key))groups.set(key,{name:castLabel11(l.casts),lines:[]});groups.get(key).lines.push(l)}
  if(!groups.size)return '';return '<section class="castsum11"><h3>CAST DETAILS <small>注文内訳</small></h3>'+Array.from(groups.values()).map(g=>'<details><summary>'+g.name+(showMoney?' · '+money(lineSum11(g.lines)):'')+'</summary>'+g.lines.map(l=>'<div class="row">'+lineDetail11(l,showMoney)+'</div>').join('')+'</details>').join('')+'</section>';
@@ -995,8 +1035,8 @@ vToggle111=function(){if(vData111().pending112)return alert('先に選択済みB
 
 // Event history is independent of visits and includes superseded/reset records.
 let historyTab112='visit';
-function historyNav112(){return '<h2>HISTORY</h2><div class="history-tabs112"><button class="'+(historyTab112==='visit'?'gold':'')+'" onclick="setHistory112(\'visit\')">来店履歴</button><button class="'+(historyTab112==='event'?'gold':'')+'" onclick="setHistory112(\'event\')">イベント履歴</button></div>'}
-function setHistory112(tab){if(page!=='history'||!['visit','event'].includes(tab))return;historyTab112=tab;historyMoney11=false;cumulativeMoney11=false;render()}
+function historyNav112(){return '<h2>HISTORY</h2><div class="history-tabs112"><button class="'+(historyTab112==='visit'?'gold':'')+'" onclick="setHistory112(\'visit\')">来店履歴</button><button class="'+(historyTab112==='event'?'gold':'')+'" onclick="setHistory112(\'event\')">イベント履歴</button><button class="'+(historyTab112==='records'?'gold':'')+'" onclick="setHistory112(\'records\')">来店実績表</button><button class="'+(historyTab112==='cheki'?'gold':'')+'" onclick="setHistory112(\'cheki\')">チェキ実績表</button></div>'}
+function setHistory112(tab){if(page!=='history'||!['visit','event','records','cheki'].includes(tab))return;historyTab112=tab;historyMoney11=false;cumulativeMoney11=false;render()}
 function eventHistory112(){
  const rows=[];
  const add=(title,r,past,prize)=>rows.push({title,r,past,prize});
@@ -1105,15 +1145,15 @@ function schedulePicker112(){
 }
 function scheduleShift112(v){return v===null||v===undefined||v==='off'?'—':v}
 function scheduleShiftStatus112(v){return v===undefined||v===null?'未発表':v==='off'?'非出勤':v}
-function scheduleWarnings112(data,d){const p=data.plans[d];if(!p||p.status==='no')return [];return [...new Set(p.route.flatMap(x=>x.casts))].filter(id=>data.shifts[d]?.[id]==null||data.shifts[d]?.[id]==='off').map(id=>scheduleCasts112.find(c=>c.id===id).name+'：'+scheduleShiftStatus112(data.shifts[d]?.[id]))}
+function scheduleWarnings112(data,d){const p=data.plans[d];if(!p||p.status==='no')return [];return [...new Set(p.route.flatMap(x=>x.casts))].filter(id=>effectiveShift115(data,d,id)==null||['off','absent'].includes(effectiveShift115(data,d,id))).map(id=>scheduleCasts112.find(c=>c.id===id).name+'：'+scheduleShiftStatus112(effectiveShift115(data,d,id)))}
 const planLabels112={go:'行く',maybe:'仕事次第',no:'行かない'};
 function scheduleView112(){
  const k=scheduleSelected112,data=scheduleData112(k),disabled=testMode?'disabled':'';
  const dates=scheduleDates112(k),saved=Object.keys(s.schedule112||{}).sort().reverse();
- return '<h2>VISIT SCHEDULE</h2><div class="jp">来店予定表</div><section><div class="schedule-period112"><button onclick="scheduleMove112(-1)" aria-label="前の期間">‹</button><button onclick="schedulePicker112()">'+schedulePeriodLabel112(k)+'</button><button onclick="scheduleMove112(1)" aria-label="次の期間">›</button></div><div class="schedule-actions112"><button onclick="scheduleImportDialog112()" '+disabled+'>出勤データ取込</button><button onclick="scheduleImageImport112()" '+disabled+'>画像を取込</button><button onclick="scheduleExport112()">予定表を画像保存</button><button onclick="scheduleShowImage112()">拡大表示</button></div>'+(saved.length?'<label class="schedule-archive-select112">保存済みの期間<select onchange="if(this.value){scheduleSelected112=this.value;render()}"><option value="">期間を選択</option>'+saved.map(key=>'<option value="'+key+'" '+(key===k?'selected':'')+'>'+schedulePeriodLabel112(key)+'</option>').join('')+'</select></label>':'')+'<div class="schedule-canvas-wrap112"><canvas id="scheduleCanvas112" aria-label="出勤表と来店予定表"></canvas></div>'+(data.image?'<details><summary>取り込んだ元画像</summary><img class="schedule-source112" src="'+data.image+'" alt="保存した予定表画像"><button class="wide" onclick="scheduleDeleteImage112()" '+disabled+'>元画像を削除</button></details>':'')+'</section><section><h3>来店予定の編集</h3><p class="muted">出勤情報を見ながら日付ごとに決定。ハシゴは順番に登録できます。</p>'+dates.map(d=>{
+ return '<h2>VISIT SCHEDULE</h2><div class="jp">来店予定表</div><section><div class="schedule-period112"><button onclick="scheduleMove112(-1)" aria-label="前の期間">‹</button><button onclick="schedulePicker112()">'+schedulePeriodLabel112(k)+'</button><button onclick="scheduleMove112(1)" aria-label="次の期間">›</button></div><button class="wide" onclick="scheduleNow113()">現在の期間へ戻る</button><div class="schedule-actions112"><button onclick="scheduleImportDialog112()" '+disabled+'>出勤データ取込</button><button onclick="scheduleImageImport112()" '+disabled+'>画像を取込</button><button onclick="scheduleExport112()">予定表を画像保存</button><button onclick="scheduleShowImage112()">拡大表示</button></div>'+(saved.length?'<label class="schedule-archive-select112">保存済みの期間<select onchange="if(this.value){scheduleSelected112=this.value;render()}"><option value="">期間を選択</option>'+saved.map(key=>'<option value="'+key+'" '+(key===k?'selected':'')+'>'+schedulePeriodLabel112(key)+'</option>').join('')+'</select></label>':'')+'<div class="schedule-canvas-wrap112"><canvas id="scheduleCanvas112" aria-label="出勤表と来店予定表"></canvas></div>'+(data.image?'<details><summary>取り込んだ元画像</summary><img class="schedule-source112" src="'+data.image+'" alt="保存した予定表画像"><button class="wide" onclick="scheduleDeleteImage112()" '+disabled+'>元画像を削除</button></details>':'')+'</section><section><h3>来店予定の編集</h3><p class="muted">出勤情報を見ながら日付ごとに決定。ハシゴは順番に登録できます。</p>'+dates.map(d=>{
   const p=data.plans[d],warnings=scheduleWarnings112(data,d);
   const status=p?planLabels112[p.status]:'未設定';
-  return '<article class="schedule-day112"><div class="row"><b>'+scheduleDateLabel112(d)+'</b><small class="schedule-state112 '+(p?.status||'unset')+'">'+status+'</small></div><div class="schedule-shifts112">'+scheduleCasts112.map(c=>'<span style="color:'+c.color+'">'+c.name+'<small>'+esc11(scheduleShiftStatus112(data.shifts[d]?.[c.id]))+'</small></span>').join('')+'</div>'+(p?.route.length?'<p class="schedule-route112">'+p.route.map(x=>'<span style="color:'+(x.store==='RicoRico'?'#42d7ef':'#ffa04e')+'">'+x.store+'</span> '+x.casts.map(id=>esc11(scheduleCasts112.find(c=>c.id===id).name)).join('・')).join(' → ')+'</p>':'')+(warnings.length?'<p class="notice">出勤情報を要確認：'+warnings.map(esc11).join('、')+'</p>':'')+'<div class="schedule-actions112"><button onclick="scheduleEditShift112(\''+d+'\')" '+disabled+'>出勤編集</button><button class="'+(p?.status==='go'?'gold':'')+'" onclick="scheduleEditPlan112(\''+d+'\')" '+disabled+'>来店予定を設定</button></div></article>'
+  return '<article class="schedule-day112"><div class="row"><b>'+scheduleDateLabel112(d)+'</b><small class="schedule-state112 '+(p?.status||'unset')+'">'+status+'</small></div><div class="schedule-shifts112">'+scheduleCasts112.map(c=>'<span style="color:'+c.color+'">'+c.name+'<small>'+shiftCard116(data,d,c.id)+'</small></span>').join('')+'</div>'+(p?.route.length?'<p class="schedule-route112">'+p.route.map(x=>'<span style="color:'+(x.store==='RicoRico'?'#42d7ef':'#ffa04e')+'">'+x.store+'</span> '+x.casts.map(id=>esc11(scheduleCasts112.find(c=>c.id===id).name)).join('・')).join(' → ')+'</p>':'')+(warnings.length?'<p class="notice">出勤情報を要確認：'+warnings.map(esc11).join('、')+'</p>':'')+'<div class="schedule-actions112"><button onclick="scheduleEditShift112(\''+d+'\')" '+disabled+'>出勤編集</button><button class="'+(p?.status==='go'?'gold':'')+'" onclick="scheduleEditPlan112(\''+d+'\')" '+disabled+'>来店予定を設定</button></div></article>'
  }).join('')+'</section>';
 }
 function scheduleEditShift112(d){
@@ -1126,7 +1166,7 @@ function scheduleEditShift112(d){
 }
 function scheduleRouteOptions112(data,d){
  const options=[];
- for(const store of scheduleStores112){const list=scheduleCasts112.filter(c=>c.store===store);for(let mask=1;mask<1<<list.length;mask++){const cs=list.filter((_,i)=>mask&(1<<i)),casts=cs.map(c=>c.id);options.push({value:store+'|'+casts.join(','),store,casts,label:store+'：'+cs.map(c=>c.name).join('・')+(cs.some(c=>data.shifts[d]?.[c.id]==null||data.shifts[d]?.[c.id]==='off')?'（要確認）':'')})}}
+ for(const store of scheduleStores112){const list=scheduleCasts112.filter(c=>c.store===store);for(let mask=1;mask<1<<list.length;mask++){const cs=list.filter((_,i)=>mask&(1<<i)),casts=cs.map(c=>c.id);options.push({value:store+'|'+casts.join(','),store,casts,label:store+'：'+cs.map(c=>c.name).join('・')+(cs.some(c=>effectiveShift115(data,d,c.id)==null||['off','absent'].includes(effectiveShift115(data,d,c.id)))?'（要確認）':'')})}}
  return options;
 }
 function scheduleEditPlan112(d){
@@ -1252,7 +1292,7 @@ function drawSchedule112(canvas,k=scheduleSelected112){
  ['日付（曜日）','店舗名','キャスト'].forEach((x,i)=>tx(x,mid(R,i),top+head/2,white,17,true,R[i+1]-R[i]-8));
  for(let i=0;i<=dates.length;i++)line(L[0],top+head+i*rowH,L.at(-1),top+head+i*rowH);
  line(L[0],top,L.at(-1),top);L.forEach(x=>line(x,top,x,leftBottom));
- dates.forEach((d,i)=>{const y=top+head+(i+.5)*rowH;tx(scheduleDateLabel112(d),mid(L,0),y,white,17,true,100);scheduleCasts112.forEach((c,j)=>{const shift=scheduleShift112(data.shifts[d]?.[c.id]);tx(shift,mid(L,j+1),y,shift==='—'?white:c.color,17,true,106)})});
+ dates.forEach((d,i)=>{const y=top+head+(i+.5)*rowH;tx(scheduleDateLabel112(d),mid(L,0),y,white,17,true,100);scheduleCasts112.forEach((c,j)=>{const rest=effectiveShift115(data,d,c.id)==='absent',shift=scheduleShift112(data.shifts[d]?.[c.id]);if(rest){if(shift==='—'){tx('(休み)',mid(L,j+1),y,'#a9b5c9',13,true,106)}else{tx(shift,mid(L,j+1),y-7.5,c.color,15,true,106);tx('(休み)',mid(L,j+1),y+9,'#a9b5c9',11,true,106)}}else tx(shift,mid(L,j+1),y,shift==='—'?white:c.color,17,true,106)})});
  line(R[0],top,R.at(-1),top);line(R[0],top+head,R.at(-1),top+head);
  let ry=top+head;
  plans.forEach((d,i)=>{
@@ -1262,7 +1302,7 @@ function drawSchedule112(canvas,k=scheduleSelected112){
   p.route.forEach((r,j)=>{
    const y=center+(j-(p.route.length-1)/2)*27,arrow=j<p.route.length-1?' →':'';
    tx(r.store+arrow,mid(R,1),y,r.store==='RicoRico'?blue:orange,17,true,153);
-   const parts=[];r.casts.forEach((id,n)=>{const c=scheduleCasts112.find(x=>x.id===id);if(n)parts.push({text:'・',color:white});parts.push({text:c.name,color:c.color})});if(arrow)parts.push({text:arrow,color:white});segments(parts,mid(R,2),y,306);
+   const parts=[];r.casts.forEach((id,n)=>{const c=scheduleCasts112.find(x=>x.id===id);if(n)parts.push({text:'・',color:white});parts.push({text:c.name+(effectiveShift115(data,d,id)==='absent'?'（休み）':''),color:c.color})});if(arrow)parts.push({text:arrow,color:white});segments(parts,mid(R,2),y,306);
   });ry+=h;line(R[0],ry,R.at(-1),ry);
  });
  R.forEach(x=>line(x,top,x,Math.max(ry,top+head)));
@@ -1280,5 +1320,548 @@ const scheduleRenderBase112=render;
 render=function(){scheduleRenderBase112();if(page==='schedule'){const c=document.getElementById('scheduleCanvas112');try{drawSchedule112(c)}catch(e){console.error(e);if(c)c.insertAdjacentHTML('afterend','<p>画像表示に対応していないブラウザです。</p>')}}};
 const scheduleGoBase112=go;
 go=function(p){const prior=page;if(p==='history'&&prior!=='history')historyTab112='visit';scheduleGoBase112(p)};
+
+// 1.1.2 — independent budget, actual visit and physical-photo records.
+const recordIds113=['chimu','kururu','hayu','shino'];
+const recordNames113=Object.fromEntries(scheduleCasts112.map(c=>[c.id,c.name]));
+const dayJST113=(t=Date.now())=>new Date(new Date(t).getTime()+9*3600000).toISOString().slice(0,10);
+const validDay113=d=>typeof d==='string'&&/^20\d\d-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d+'T00:00:00Z'))&&new Date(d+'T00:00:00Z').toISOString().slice(0,10)===d;
+const validIds113=a=>Array.isArray(a)&&a.length<=4&&unique11(a)&&a.every(id=>recordIds113.includes(id));
+const normalize113=a=>recordIds113.filter(id=>a.includes(id));
+const groupKey113=a=>[...new Set(a)].sort((a,b)=>{const ai=recordIds113.indexOf(a),bi=recordIds113.indexOf(b);return (ai<0?100:ai)-(bi<0?100:bi)||a.localeCompare(b)}).join('|');
+const recordGroups113=[['chimu'],['kururu'],['hayu'],['shino'],['chimu','kururu'],['chimu','hayu'],['kururu','hayu'],['chimu','kururu','hayu']];
+const labelGroup113=a=>a.map(id=>recordNames113[id]||billConfig11().casts.find(c=>c.id===id)?.name||id).join(' ＆ ');
+const validActual113=a=>a&&validDay113(a.date)&&validIds113(a.casts);
+const validManual113=a=>Array.isArray(a)&&a.length<=5000&&a.every(x=>validActual113(x)&&x.date>='2026-01-01'&&x.casts.length)&&unique11(a.map(x=>x.date));
+const validShino113=a=>Array.isArray(a)&&a.length<=5000&&a.every(x=>x&&validDay113(x.date)&&x.date>='2027-01-01'&&int11(x.qty,10000)&&x.qty>0)&&unique11(a.map(x=>x.date));
+const valid2026Counts113=o=>scheduleObj112(o)&&Object.entries(o).every(([k,n])=>recordGroups113.some(g=>groupKey113(g)===k)&&int11(n,1000000));
+const preRecordVisit113=validVisit;
+validVisit=v=>preRecordVisit113(v)&&(v.actual113===undefined||validActual113(v.actual113));
+const preRecordSettings113=validSettings;
+validSettings=o=>preRecordSettings113(o)&&(o.manualVisits113===undefined||validManual113(o.manualVisits113))&&(o.manualShino113===undefined||validShino113(o.manualShino113))&&(o.cheki2026_113===undefined||valid2026Counts113(o.cheki2026_113));
+
+// Pricing snapshot: unit is total per physical photograph; old lines remain unmodified.
+const baseRowValid113=rowValid11;
+rowValid11=l=>baseRowValid113(l)&&(l.photo113===undefined||l.category==='cheki'&&!l.pending&&l.surcharge===0&&l.casts.length>=1&&int11(l.photo113,20000000)&&l.unit===l.photo113*l.casts.length);
+function photoLine113(l,base,casts=l.casts){
+ if(!casts.length||!int11(base,20000000)||!int11(base*casts.length,20000000))throw Error('photo price');
+ l.casts=copy11(casts);l.photo113=base;l.unit=base*casts.length;return l
+}
+const baseCatalog113=catalogLine11;
+catalogLine11=function(id,qty=1,casts=[],config=billConfig11()){
+ const l=baseCatalog113(id,qty,casts,config);
+ return l.category==='cheki'&&casts.length?photoLine113(l,l.unit):l
+};
+const baseDetail113=lineDetail11;
+lineDetail11=function(l,showMoney=true){
+ if(l.photo113===undefined)return baseDetail113(l,showMoney);
+ return '<span>'+esc11(l.name)+' ×'+l.qty+'枚<br><small>'+castLabel11(l.casts)+(l.casts.length>1?' · ユニット '+l.casts.length+'人':' · ソロ')+(showMoney?' · '+money(l.unit*l.qty):'')+'</small></span>'
+};
+function photoEdit113(id){
+ if(!visitWritable11())return;const b=billForCurrent11(),l=b.lines.find(x=>x.id===id);if(!l||l.photo113===undefined)return;
+ const d=editor('チェキ注文編集','<label>商品名<input id="name11" maxlength="160" required value="'+esc11(l.name)+'"></label><label>撮影枚数<input id="qty11" type="number" min="1" max="10000" value="'+l.qty+'"></label><label>1人あたり税込単価'+fieldPrice11('price11',l.photo113)+'</label>'+castPicker11(l.casts)+'<p id="photoTotal113" class="notice"></p>','<button type="button" class="wide dangerbtn" id="remove11">注文取消</button>',e=>{
+  if(!visitWritable11())return false;const name=e.querySelector('#name11').value.trim(),qty=orderQty11(e),raw=e.querySelector('#price11').value,cs=castRead11(e,l.casts);
+  if(!nonempty11(name,160)||!int11(qty,10000)||!qty||!moneyInput11(raw)||!cs.length||cs.length>20||!int11(Number(raw)*cs.length,20000000)){alert('枚数・単価・キャストを確認してください');return false}
+  return persistEdit11(()=>{l.name=name;l.qty=qty;photoLine113(l,Number(raw),cs)})
+ });
+ const show=()=>{const qty=Number(d.querySelector('#qty11').value),base=Number(d.querySelector('#price11').value),n=photoCountSelected113(d);d.querySelector('#photoTotal113').textContent=n&&qty>0&&base>=0?qty+'枚 × '+n+'人 × '+money(base)+' = '+money(qty*n*base):'キャスト・枚数を指定してください'};
+ d.addEventListener('input',show);d.addEventListener('change',show);show();
+ d.querySelector('#remove11').onclick=()=>{if(visitWritable11()&&confirm('この注文を取り消しますか？')&&persistEdit11(()=>b.lines=b.lines.filter(x=>x.id!==id)))d.close()}
+}
+const baseEditOrder113=editOrder11;
+editOrder11=function(id){const l=current()?.bill11?.lines.find(x=>x.id===id);return l?.photo113!==undefined?photoEdit113(id):baseEditOrder113(id)};
+function photoCountSelected113(d){const selected=[...d.querySelectorAll('[data-cast11]:checked'),...d.querySelectorAll('[data-oldcast11]:checked')];const name=d.querySelector('#othercast11')?.value?.trim();const registered=billConfig11().casts.find(c=>c.name===name);return selected.length+(name&&!selected.some(x=>x.value===registered?.id)?1:0)}
+function photoNewPreview113(d,cfg){
+ const show=()=>{const m=menu11(d.querySelector('#menu11').value,cfg),n=photoCountSelected113(d),qty=Number(d.querySelector('#qty11').value);d.querySelector('#photoTotal113').textContent=m&&n&&qty>0?qty+'枚 × '+n+'人 × '+money(price11(m,cfg.tax))+' = '+money(qty*n*price11(m,cfg.tax)):'キャスト・枚数を指定してください'};
+ d.addEventListener('input',show);d.addEventListener('change',show);show()
+}
+
+// New game cheki snapshots also retain true physical count and apply participant multiplier.
+// Older rewards never silently change their recorded price.
+const baseRewardProduct113=rewardProduct11;
+rewardProduct11=function(rate,id,n=1){
+ return baseRewardProduct113(rate,id,n).map(l=>{if(rate.photoPricing113&&l.category==='cheki'){l.menuId=id;return photoLine113(l,l.unit)}return l})
+};
+const baseRewardRates113=rewardRates11;
+rewardRates11=function(){const r=baseRewardRates113();r.photoPricing113=true;return r};
+const baseEditRewardCast113=editRewardCast11;
+editRewardCast11=function(i){
+ if(!visitWritable11())return;const r=current().rewards[i];if(!r?.billLines11?.length||r.prestigePending)return;
+ if(!r.billRates11?.photoPricing113)return baseEditRewardCast113(i);
+ const selected=r.billRates11.casts||r.billLines11[0].casts;
+ editor('景品の対象キャスト',castPicker11(selected),'チェキは撮影枚数 × 選択人数で計算します。チェキ以外の金額は変わりません。',d=>{
+  const cs=castRead11(d,selected);if(!cs.length||cs.length>20||r.billLines11.some(l=>l.photo113!==undefined&&!int11(l.photo113*cs.length,20000000))){alert('対象キャスト・金額を確認してください');return false}
+  return persistEdit11(()=>{r.billRates11.casts=copy11(cs);r.billLines11.forEach(l=>{if(l.photo113!==undefined)photoLine113(l,l.photo113,cs);else l.casts=copy11(cs)});r.amount=lineSum11(r.billLines11)})
+ })
+};
+// A redeemed login bonus is always a single recipient; no repricing required.
+const baseFinishVisit113=finishVisit11;
+function recordChecks113(selected=[]){return '<fieldset class="cast-checks11"><legend>実際に会ったキャスト</legend>'+scheduleCasts112.map(c=>'<label><input type="checkbox" data-actual113 value="'+c.id+'" '+(selected.includes(c.id)?'checked':'')+'> '+c.name+'（'+c.store+'）</label>').join('')+'</fieldset>'}
+const readActual113=d=>normalize113([...d.querySelectorAll('[data-actual113]:checked')].map(x=>x.value));
+const recordWritable113=()=>!testMode&&!busy&&page==='history';
+function inferredCasts113(v){return normalize113(allVisitLines11(v).filter(l=>l.category!=='legacy').flatMap(l=>l.casts.map(c=>c.id)))}
+function actualDate113(v){return v.actual113?.date||dayJST113(v.date)}
+finishVisit11=function(){
+ if(!visitWritable11()||pendingLines11(current()).length)return;const v=current();
+ if(v.rewards.some(r=>r.prestigePending||r.penaltyPending11||r.billing==='pending'))return baseFinishVisit113();
+ const a=v.actual113||{date:dayJST113(v.date),casts:inferredCasts113(v)};
+ editor('来店終了・実績登録','<p class="price">'+money(total(v))+'</p><label>実際の来店日<input id="actualdate113" type="date" required min="2026-01-01" max="'+dayJST113()+'" value="'+a.date+'"></label>'+recordChecks113(a.casts), '注文先を初期選択しています。実際に会ったキャストを確認してください。2026年の実績表は手動記録を使用します。',d=>{
+  const date=d.querySelector('#actualdate113').value,casts=readActual113(d);
+  if(!visitWritable11()||current()!==v||!validDay113(date)||date<'2026-01-01'||date>dayJST113())return false;
+  if(!confirm('最終会計 '+money(total(v))+'\n来店を終了しますか？'))return false;
+  return persistEdit11(()=>{s.visits.push({...v,actual113:{date,casts},ended:new Date().toISOString()});s.active=null})
+ })
+};
+function editActual113(i){
+ if(!recordWritable113())return;const v=s.visits[i];if(!v)return;
+ const a=v.actual113||{date:dayJST113(v.date),casts:inferredCasts113(v)};
+ editor('来店実績を編集','<label>実際の来店日<input id="actualdate113" type="date" required min="2026-01-01" max="'+dayJST113()+'" value="'+a.date+'"></label>'+recordChecks113(a.casts),'会計金額・注文・景品は変更しません。',d=>{
+  const date=d.querySelector('#actualdate113').value,casts=readActual113(d);if(!recordWritable113()||!validDay113(date)||date<'2026-01-01'||date>dayJST113())return false;
+  return persistEdit11(()=>v.actual113={date,casts})
+ })
+}
+function manualVisit113(date=null){
+ if(!recordWritable113())return;const old=(s.manualVisits113||[]).find(x=>x.date===date),today=dayJST113();
+ const d=editor(old?'手動来店実績を編集':'手動来店実績を追加','<label>来店日<input id="actualdate113" type="date" required min="2026-01-01" max="'+today+'" value="'+(date||today)+'"></label>'+recordChecks113(old?.casts||[]),old?'<button type="button" class="wide dangerbtn" id="remove113">削除</button>':'2026年は手動入力。2027年以降もアプリ外の来店（しのちゃん等）を追加できます。',d=>{
+  const dt=d.querySelector('#actualdate113').value,casts=readActual113(d);if(!recordWritable113()||!validDay113(dt)||dt<'2026-01-01'||dt>dayJST113()||!casts.length){alert('日付とキャストを確認してください');return false}
+  if((s.manualVisits113||[]).some(x=>x!==old&&x.date===dt)&&!confirm('同じ日の手動記録があります。キャストを統合しますか？'))return false;
+  return persistEdit11(()=>{const a=(s.manualVisits113||[]).filter(x=>x!==old),existing=a.find(x=>x.date===dt);if(existing)existing.casts=normalize113([...existing.casts,...casts]);else a.push({date:dt,casts});s.manualVisits113=a})
+ });if(old)d.querySelector('#remove113').onclick=()=>{if(recordWritable113()&&confirm('手動記録を削除しますか？')&&persistEdit11(()=>s.manualVisits113=s.manualVisits113.filter(x=>x!==old)))d.close()}
+}
+function actualDays113(today=dayJST113()){
+ const map=new Map(),add=(date,ids)=>{if(date>today)return;const old=map.get(date)||new Set();ids.forEach(id=>old.add(id));map.set(date,old)};
+ for(const a of s.manualVisits113||[])add(a.date,a.casts);
+ for(const v of s.visits){const d=actualDate113(v);if(d>='2027-01-01')add(d,v.actual113?.casts||[])}
+ return map
+}
+function visitStats113(filter,today=dayJST113()){
+ const days=actualDays113(today),match=d=>d<=today&&(!filter||d.startsWith(filter));
+ const dates=[...days.keys()].filter(match).sort(),out=Object.fromEntries(recordIds113.map(id=>[id,{visits:0,shift:0,matched:0,unknown:0,off:0}]));
+ for(const d of dates){for(const id of days.get(d)){const q=out[id];q.visits++;if(d<'2027-01-01')continue;const row=s.schedule112?.[d.slice(0,7)+'-'+(Number(d.slice(-2))<=15?1:2)]?.shifts?.[d]?.[id];if(row==null)q.unknown++;else if(row==='off')q.off++;else q.matched++}}
+ for(const p of Object.values(s.schedule112||{}))for(const [d,row] of Object.entries(p.shifts))if(d>='2027-01-01'&&match(d))for(const id of recordIds113)if(row[id]!=null&&row[id]!=='off')out[id].shift++;
+ return {dates,out,days}
+}
+let statsYear113=Number(dayJST113().slice(0,4)),statsMonth113=0;
+function statsFilter113(){return statsYear113===0?'':String(statsYear113)+(statsMonth113?'-'+String(statsMonth113).padStart(2,'0'):'')}
+function statsPeriod113(){return statsYear113===0?'累計':statsYear113+'年'+(statsMonth113?statsMonth113+'月':'通年')}
+function statsControls113(){
+ const years=Array.from({length:Math.max(2027,Number(dayJST113().slice(0,4)))-2026+1},(_,i)=>2026+i);
+ return '<section><div class="stats-controls113"><label>年<select onchange="statsYear113=Number(this.value);statsMonth113=0;render()"><option value="0" '+(statsYear113===0?'selected':'')+'>累計</option>'+years.map(y=>'<option value="'+y+'" '+(statsYear113===y?'selected':'')+'>'+y+'年</option>').join('')+'</select></label><label>月<select '+(!statsYear113?'disabled':'')+' onchange="statsMonth113=Number(this.value);render()"><option value="0">通年</option>'+Array.from({length:12},(_,i)=>'<option value="'+(i+1)+'" '+(statsMonth113===i+1?'selected':'')+'>'+(i+1)+'月</option>').join('')+'</select></label></div><button class="wide" onclick="statsYear113=Number(dayJST113().slice(0,4));statsMonth113=Number(dayJST113().slice(5,7));render()">今月へ戻る</button></section>'
+}
+const countTable113=(headers,rows)=>'<div class="stats-scroll113"><table class="stats-table113"><thead><tr>'+headers.map(n=>'<th>'+esc11(n)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((v,i)=>'<td'+(i===0?' class="stats-name113"':'')+'>'+esc11(String(v))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+function visitSummaryRows113(st){
+ return recordIds113.map(id=>[recordNames113[id],st.out[id].visits+'日'])
+}
+function visitRecordView113(){
+ const filter=statsFilter113(),st=visitStats113(filter),disabled=testMode?'disabled':'',missing=s.visits.map((v,i)=>({v,i})).filter(({v})=>actualDate113(v).startsWith(filter));
+ const monthRows=statsYear113&&!statsMonth113?Array.from({length:12},(_,i)=>{const t=visitStats113(statsYear113+'-'+String(i+1).padStart(2,'0'));return [i+1+'月',...recordIds113.map(id=>t.out[id].visits),t.dates.length]}):[];
+ return '<h3>VISIT RECORD <small>来店実績表</small></h3>'+statsControls113()+'<section><div class="muted">'+statsPeriod113()+'</div><div class="price">'+st.dates.length+'日</div><small>来店日数（同日のハシゴ・再来店は1日）</small>'+countTable113(['キャスト','来店日数'],visitSummaryRows113(st))+'<button class="wide" onclick="exportVisit113()">実績表を画像保存</button></section>'+(monthRows.length?'<section><h3>月別来店日数</h3>'+countTable113(['月','ちむ','くるる','はゆ','しの','全体'],monthRows)+'</section>':'')+'<section><h3>来店記録</h3><button class="wide" onclick="manualVisit113()" '+disabled+'>手動来店を追加</button><button class="wide" onclick="importVisits113()" '+disabled+'>来店実績データ取込</button>'+visitMatrix113(st)+(!st.dates.length?'<p class="muted">この期間の記録はありません。</p>':'')+'</section><section><h3>手動記録の編集</h3>'+ (s.manualVisits113||[]).filter(x=>x.date.startsWith(filter)).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>'<div class="row"><span>'+x.date+'<br><small>'+esc11(x.casts.map(id=>recordNames113[id]).join('・'))+'</small></span><button onclick="manualVisit113(\''+x.date+'\')" '+disabled+'>編集</button></div>').join('')+'<details '+(missing.some(({v})=>!v.actual113)?'open':'')+'><summary>会計履歴のキャスト確認・修正</summary>'+missing.slice().reverse().map(({v,i})=>'<div class="row"><span>'+actualDate113(v)+'<br><small>'+esc11(v.actual113?v.actual113.casts.map(id=>recordNames113[id]).join('・')||'対象なし':'未確認')+'</small></span><button onclick="editActual113('+i+')" '+disabled+'>編集</button></div>').join('')+'</details></section>'
+}
+function exportVisit113(){
+ const st=visitStats113(statsFilter113()),rows=visitSummaryRows113(st),c=document.createElement('canvas'),ctx=c.getContext('2d');if(!ctx)return;
+ const monthRows=statsYear113&&!statsMonth113?Array.from({length:12},(_,i)=>{const t=visitStats113(statsYear113+'-'+String(i+1).padStart(2,'0'));return [i+1+'月',...recordIds113.map(id=>String(t.out[id].visits)),String(t.dates.length)]}):[];
+ const details=st.dates.map(d=>[d,...recordIds113.map(id=>st.days.get(d).has(id)?'○':'—')]);
+ const height=410+(monthRows.length?48*(monthRows.length+2):0)+48*(details.length+2);if(height>10000)return alert('画像のサイズ上限のため、月別に保存してください。');c.width=1500;c.height=height;
+ ctx.fillStyle='#141725';ctx.fillRect(0,0,c.width,c.height);ctx.textAlign='center';ctx.textBaseline='middle';
+ const t=(s,x,y,size=27,col='#f0f2fa',max=undefined)=>{ctx.font='700 '+size+'px "Hiragino Sans",Meiryo,sans-serif';ctx.fillStyle=col;max?ctx.fillText(s,x,y,max):ctx.fillText(s,x,y)};
+ let y=36;t('来店実績表',750,y,46,'#ffa04e');y+=55;t(statsPeriod113()+' · 来店 '+st.dates.length+'日',750,y,32);y+=40;
+ const draw=(heads,arr,widths)=>{const all=[heads,...arr],start=30;for(const row of all){let x=start;row.forEach((v,i)=>{ctx.strokeStyle='#414656';ctx.strokeRect(x,y,widths[i],48);t(String(v),x+widths[i]/2,y+24,26,i===0?'#f0f2fa':all[0]===row?'#42d7ef':'#f0f2fa',widths[i]-14);x+=widths[i]});y+=48}y+=24};
+ draw(['キャスト','来店日数'],rows,[720,720]);
+ if(monthRows.length)draw(['月','ちむ','くるる','はゆ','しの','全体'],monthRows,[240,240,240,240,240,240]);
+ draw(['日付','ちむちゃん','くるるちゃん','はゆちゃん','しのちゃん'],details,[320,280,280,280,280]);c.toBlob(blob=>{if(!blob)return;const a=document.createElement('a');a.download='来店実績表_'+statsPeriod113()+'.png';a.href=URL.createObjectURL(blob);a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)},'image/png')
+}
+
+// DEV2: retain physical photographs as the single counting unit, and derive every
+// period/type/group/cast view from the same entries.
+const chekiKnownTypes114=['single','double','deco'];
+const chekiTypes114=[...chekiKnownTypes114,'other'];
+const chekiTypeNames114={all:'全種類',single:'片面',double:'両面',deco:'デコ',other:'未分類'};
+function blankTypes114(){return {single:0,double:0,deco:0,other:0}}
+const typeSum114=t=>chekiTypes114.reduce((sum,k)=>sum+(t?.[k]||0),0);
+const validKnownTypes114=(o,limit)=>scheduleObj112(o)&&Object.entries(o).every(([k,n])=>chekiKnownTypes114.includes(k)&&int11(n,limit))&&typeSum114(o)<=limit;
+const previousChekiSettings114=validSettings;
+validSettings=o=>previousChekiSettings114(o)&&(
+ o.cheki2026Types114===undefined||scheduleObj112(o.cheki2026Types114)&&Object.entries(o.cheki2026Types114).every(([k,t])=>own11(o.cheki2026_113||{},k)&&validKnownTypes114(t,o.cheki2026_113[k]))
+ )&&(o.manualShino113||[]).every(x=>x.types114===undefined||validKnownTypes114(x.types114,x.qty));
+function appendTypedEntries114(add,date,ids,qty,breakdown,pending=0){
+ for(const t of chekiKnownTypes114)if(breakdown?.[t])add(date,ids,breakdown[t],t,t==='deco'?pending:0);
+ const remainder=qty-typeSum114(breakdown);if(remainder>0)add(date,ids,remainder,'other')
+}
+function chekiStats113(filter,today=dayJST113()){
+ const groups=new Map(),castTotals=new Map(),groupTypes=new Map(),castTypes=new Map(),names=new Map(Object.entries(recordNames113)),types=blankTypes114(),unknown=[],entries=[];
+ const matches=d=>d<=today&&(!filter||d.startsWith(filter));
+ const typeRow=(m,k,t,n)=>{if(!m.has(k))m.set(k,blankTypes114());m.get(k)[t]+=n};
+ const add=(date,ids,n,type='other',u=0)=>{
+  if(!n)return;const k=groupKey113(ids),cs=k.split('|');entries.push({date,ids:cs,key:k,n,type,u});groups.set(k,(groups.get(k)||0)+n);typeRow(groupTypes,k,type,n);
+  for(const id of cs){castTotals.set(id,(castTotals.get(id)||0)+n);typeRow(castTypes,id,type,n)}
+  types[type]+=n;
+ };
+ const annual2026=!filter||filter==='2026';
+ if(annual2026)for(const [k,n] of Object.entries(s.cheki2026_113||{}))appendTypedEntries114(add,null,k.split('|'),n,s.cheki2026Types114?.[k],s.cheki2026Pending115?.[k]||0);
+ for(const v of s.visits){
+  const date=actualDate113(v);if(date<'2027-01-01'||!matches(date))continue;
+  for(const l of allVisitLines11(v)){
+   if(l.category!=='cheki'){if(/チェキ/.test(l.name)&&['custom','legacy','other','event'].includes(l.category))unknown.push({date,name:l.name,reason:'チェキ種別なし'});continue}
+   const ids=l.casts.map(c=>c.id);l.casts.forEach(c=>{if(!names.has(c.id))names.set(c.id,c.name)});
+   if(ids.length===1&&ids[0]==='shino')continue;
+   if(l.pending||!ids.length||ids.includes('legacy')||ids.includes('shino')||ids.length>1&&l.photo113===undefined){unknown.push({date,name:l.name,reason:'枚数または対象が未確定'});continue}
+   const type=l.menuId==='cheki'||l.name==='片面チェキ'?'single':l.menuId==='double'||l.name==='両面チェキ'?'double':l.menuId==='deco'||/デコチェキ/.test(l.name)?'deco':'other';add(date,ids,l.qty,type,l.unreceived115||0)
+  }
+ }
+ for(const x of s.manualShino113||[])if(matches(x.date))appendTypedEntries114(add,x.date,['shino'],x.qty,x.types114,x.pending115||0);
+ const total=[...groups.values()].reduce((a,b)=>a+b,0);
+ return {groups,castTotals,groupTypes,castTypes,names,types,unknown,total,annual2026,entries}
+}
+function typesFields114(prefix,old={}){
+ return '<div class="cheki-type-fields114">'+chekiKnownTypes114.map(t=>'<label>'+chekiTypeNames114[t]+'<input type="number" min="0" max="1000000" step="1" inputmode="numeric" id="'+prefix+t+'" placeholder="未記録" value="'+(old[t]??'')+'"></label>').join('')+'</div>'
+}
+function readTypedCount114(d,totalId,prefix,max){
+ const raw=d.querySelector('#'+totalId).value,types={};let entered=false;
+ for(const t of chekiKnownTypes114){
+  const v=d.querySelector('#'+prefix+t).value;if(v==='')continue;
+  if(!int11(Number(v),max))return null;types[t]=Number(v);entered=true
+ }
+ if(raw===''&&!entered)return {qty:null,types};
+ const qty=raw===''?typeSum114(types):Number(raw);
+ if(!int11(qty,max)||!validKnownTypes114(types,qty))return null;
+ return {qty,types}
+}
+function editCheki2026_113(){
+ if(!recordWritable113())return;
+ const old=s.cheki2026_113||{},details=s.cheki2026Types114||{};
+ editor('2026年チェキ実績を入力','<p class="muted">合計だけでも登録できます。種類別が分かる場合は入力してください。未分類は合計から自動計算します。</p>'+recordGroups113.map((g,i)=>{
+  const k=groupKey113(g);return '<div class="prize-edit11"><b>'+esc11(labelGroup113(g))+(g.length===1?'（ソロ）':'（ユニット）')+'</b><label>実枚数・合計<input type="number" min="0" max="1000000" step="1" inputmode="numeric" id="count2026_'+i+'" placeholder="未入力" value="'+(old[k]??'')+'"></label>'+typesFields114('type2026_'+i+'_',details[k])+'</div>'
+ }).join(''),'2026年は年間集計のみ。種類別の合計が実枚数を超えないように入力してください。',d=>{
+  if(!recordWritable113())return false;const next={},nTypes={};
+  for(let i=0;i<recordGroups113.length;i++){const x=readTypedCount114(d,'count2026_'+i,'type2026_'+i+'_',1000000);if(!x){alert('実枚数・種類別枚数を確認してください。');return false}if(x.qty===null)continue;const k=groupKey113(recordGroups113[i]);next[k]=x.qty;if(Object.keys(x.types).length)nTypes[k]=x.types}
+  return persistEdit11(()=>{s.cheki2026_113=next;s.cheki2026Types114=nTypes})
+ })
+}
+function editShino113(date=null){
+ if(!recordWritable113())return;const old=(s.manualShino113||[]).find(x=>x.date===date);
+ const d=editor('しのちゃん・チェキ実績','<label>来店日<input id="shinodate113" type="date" min="2027-01-01" max="'+dayJST113()+'" required value="'+(date||dayJST113())+'"></label><label>その日の合計枚数<input id="shinoqty113" type="number" min="0" max="10000" step="1" inputmode="numeric" placeholder="種類別から自動計算" value="'+(old?.qty??'')+'"></label>'+typesFields114('shinotype114_',old?.types114),old?'<button type="button" class="wide dangerbtn" id="remove113">削除</button>':'合計だけでも登録できます。種類別の差分は未分類になります。会計には反映しません。',e=>{
+  const dt=e.querySelector('#shinodate113').value,x=readTypedCount114(e,'shinoqty113','shinotype114_',10000);
+  if(!recordWritable113()||!validDay113(dt)||dt<'2027-01-01'||dt>dayJST113()||!x?.qty){alert('日付・合計・種類別枚数を確認してください。');return false}
+  if((s.manualShino113||[]).some(x=>x!==old&&x.date===dt)&&!confirm('その日の登録枚数を置き換えますか？'))return false;
+  return persistEdit11(()=>s.manualShino113=[...(s.manualShino113||[]).filter(x=>x!==old&&x.date!==dt),{date:dt,qty:x.qty,types114:x.types}])
+ });if(old)d.querySelector('#remove113').onclick=()=>{if(recordWritable113()&&confirm('この記録を削除しますか？')&&persistEdit11(()=>s.manualShino113=s.manualShino113.filter(x=>x!==old)))d.close()}
+}
+let chekiType114='all',chekiMode114='all';
+function chekiSet114(key,value){
+ if(key==='type'&&own11(chekiTypeNames114,value))chekiType114=value;
+ else if(key==='mode'&&['all','solo','unit'].includes(value))chekiMode114=value;
+ else return;render()
+}
+function chekiPeriod114(mode){
+ if(mode==='year'){statsMonth113=0}
+ else if(mode==='month'){const today=dayJST113(),year=Number(today.slice(0,4));if(!statsYear113)statsYear113=year;statsMonth113=statsMonth113||(statsYear113===year?Number(today.slice(5,7)):1)}
+ render()
+}
+function chekiControls114(){
+ return '<div class="stats-controls113 cheki-switch114"><button class="'+(statsMonth113?'gold':'')+'" onclick="chekiPeriod114(\'month\')">月単位（1日ごと）</button><button class="'+(!statsMonth113?'gold':'')+'" onclick="chekiPeriod114(\'year\')">年単位（1か月ごと）</button></div>'+statsControls113()
+}
+function chekiCountSlice114(entries,type='all',mode='all'){
+ const casts=new Map(),groups=new Map(),pendingCasts=new Map(),pendingGroups=new Map();let total=0,pendingTotal=0;
+ for(const e of entries){
+  if(type!=='all'&&e.type!==type||mode==='solo'&&e.ids.length!==1||mode==='unit'&&e.ids.length===1)continue;
+  total+=e.n;pendingTotal+=e.u||0;groups.set(e.key,(groups.get(e.key)||0)+e.n);pendingGroups.set(e.key,(pendingGroups.get(e.key)||0)+(e.u||0));e.ids.forEach(id=>{casts.set(id,(casts.get(id)||0)+e.n);pendingCasts.set(id,(pendingCasts.get(id)||0)+(e.u||0))})
+ }
+ return {casts,groups,total,pendingCasts,pendingGroups,pendingTotal}
+}
+function chekiPeriods114(r,year,month,today=dayJST113()){
+ const filter=year?String(year)+(month?'-'+String(month).padStart(2,'0'):''):'';
+ const by=new Map(),keyOf=e=>e.date?(month?e.date:year?e.date.slice(0,7):e.date.slice(0,4)):'2026';
+ for(const e of r.entries){const k=keyOf(e);if(!by.has(k))by.set(k,[]);by.get(k).push(e)}
+ let keys;
+ if(month){
+  // Include all recorded visits (even if no cheki) and manual cheki dates; no planned visits.
+  if(year===2026)return [];
+  keys=[...new Set([...visitStats113(filter,today).dates,...by.keys()])].filter(k=>k.startsWith(filter)&&k<=today).sort();
+ }else if(year){keys=Array.from({length:12},(_,i)=>year+'-'+String(i+1).padStart(2,'0'))}
+ else{keys=Array.from({length:Math.max(0,Number(today.slice(0,4))-2026+1)},(_,i)=>String(2026+i))}
+ return keys.map(key=>({key,label:month?Number(key.slice(5,7))+'/'+Number(key.slice(-2)):year?Number(key.slice(5,7))+'月':key+'年',
+  entries:by.get(key)||[],unavailable:year===2026||(!month&&year&&key>today.slice(0,7))}))
+}
+function chekiCastName114(id,r,short=false){const n=r.names.get(id)||recordNames113[id]||id;return short?n.replace(/ちゃん$/,''):n}
+function chekiGroupName114(key,r,short=false){return key.split('|').map(id=>chekiCastName114(id,r,short)).join(short?'＆':' ＆ ')}
+function chekiColor114(id){return scheduleCasts112.find(x=>x.id===id)?.color||'#f5d58d'}
+function compactChekiTable114(headers,rows,colors=[],total=null){
+ return '<div class="stats-scroll113 cheki-table-wrap114"><table class="cheki-table114'+(headers.length>6?' cheki-wide114':'')+'"><thead><tr>'+headers.map((h,i)=>'<th'+(colors[i]?' style="color:'+colors[i]+'"':'')+' scope="col">'+esc11(String(h))+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((v,i)=>i===0?'<th scope="row">'+esc11(String(v))+'</th>':'<td'+(v==='—'?' class="unavailable114"':parseInt(v)>0||String(v).includes('(')?' class="hascount114"':'')+'>'+esc11(String(v))+'</td>').join('')+'</tr>').join('')+'</tbody>'+(total?'<tfoot><tr>'+total.map((x,i)=>i===0?'<th scope="row">'+esc11(String(x))+'</th>':'<td>'+esc11(String(x))+'</td>').join('')+'</tr></tfoot>':'')+'</table></div>'
+}
+function chekiMatrix114(r,periods,castIds,unitKeys){
+ const label=statsMonth113?'日付':statsYear113?'月':'年',partial2026=statsYear113===2026;
+ const get=(p)=>chekiCountSlice114(p.entries,chekiType114,chekiMode114);
+ const all=chekiCountSlice114(r.entries,chekiType114,chekiMode114);
+ const show=v=>partial2026&&statsMonth113?'—':v;
+ const rows=periods.map(p=>{const a=get(p);return [p.label,...castIds.map(id=>p.unavailable?'—':formatCount115(a.casts.get(id),a.pendingCasts.get(id))),p.unavailable?'—':formatCount115(a.total,a.pendingTotal)]});
+ const summary=[statsMonth113?'月合計':statsYear113?'年合計':'累計',...castIds.map(id=>show(formatCount115(all.casts.get(id),all.pendingCasts.get(id)))),show(formatCount115(all.total,all.pendingTotal))];
+ const typeOpts=Object.entries(chekiTypeNames114).map(([k,n])=>'<option value="'+k+'" '+(chekiType114===k?'selected':'')+'>'+n+'</option>').join('');
+ const scopeOpts=[['all','全チェキ（参加枚数）'],['solo','ソロのみ'],['unit','ユニット参加のみ']].map(([k,n])=>'<option value="'+k+'" '+(chekiMode114===k?'selected':'')+'>'+n+'</option>').join('');
+ const castTable=compactChekiTable114([label,...castIds.map(id=>chekiCastName114(id,r,true)),'実枚数'],rows,[null,...castIds.map(chekiColor114)],summary);
+ // A separate combination matrix is needed to avoid conflating appearances with photos.
+ const unitRows=periods.map(p=>{const a=chekiCountSlice114(p.entries,chekiType114,'unit');return [p.label,...unitKeys.map(k=>p.unavailable?'—':formatCount115(a.groups.get(k),a.pendingGroups.get(k))),p.unavailable?'—':formatCount115(a.total,a.pendingTotal)]});
+ const unitSum=chekiCountSlice114(r.entries,chekiType114,'unit');
+ const unitTable=compactChekiTable114([label,...unitKeys.map(k=>chekiGroupName114(k,r,true)),'実枚数'],unitRows,[],[summary[0],...unitKeys.map(k=>show(formatCount115(unitSum.groups.get(k),unitSum.pendingGroups.get(k)))),show(formatCount115(unitSum.total,unitSum.pendingTotal))]);
+ const noDetail=partial2026?'<p class="muted">2026年は年間の手入力データのみ。日別・月別の枚数は記録されていません。</p>':!periods.length?'<p class="muted">この期間に退店済み・手動登録済みの来店はありません。</p>':'';
+ return '<section class="cheki-matrix-section114"><h3>'+(statsMonth113?'日別チェキ実績':statsYear113?'月別チェキ実績':'年別チェキ実績')+'</h3><div class="cheki-filters114"><label>表示対象<select onchange="chekiSet114(\'mode\',this.value)">'+scopeOpts+'</select></label><label>種類<select onchange="chekiSet114(\'type\',this.value)">'+typeOpts+'</select></label></div>'+noDetail+castTable+'<small>キャスト列は選択した対象の参加枚数、実枚数は写真の数（ユニット重複なし）。未来や未記録の期間は —。</small></section><section class="cheki-matrix-section114"><h3>ユニット'+(statsMonth113?'日別':statsYear113?'月別':'年別')+'実績</h3><small>'+chekiTypeNames114[chekiType114]+'・組み合わせ別の撮影枚数</small>'+unitTable+'</section>'
+}
+function chekiBreakdown114(r,title,keys,map,label,colors=false){
+ const unrecorded=!!statsMonth113&&statsYear113===2026,annual=statsYear113===2026&&!statsMonth113;
+ const row=(k)=>{const t=map.get(k)||blankTypes114(),missing=unrecorded||annual&&map===r.groupTypes&&!own11(s.cheki2026_113||{},k);const e=r.entries.filter(e=>map===r.groupTypes?e.key===k:e.ids.includes(k));return [label(k),...chekiTypes114.map(tk=>missing?'—':formatCount115(t[tk],pendingSum115(e.filter(x=>x.type===tk)))),missing?'—':formatCount115(typeSum114(t),pendingSum115(e))]};
+ return '<section><h3>'+title+'</h3>'+compactChekiTable114(['キャスト／組','片面','両面','デコ','未分類','合計'],keys.map(row))+'</section>'
+}
+function chekiRecordView113(){
+ const filter=statsFilter113(),r=chekiStats113(filter),disabled=testMode?'disabled':'',groups=new Set([...recordGroups113.map(groupKey113),...r.groups.keys()]);
+ const month2026=statsYear113===2026&&statsMonth113,counts=s.cheki2026_113||{};
+ const castIds=[...new Set([...recordIds113,...r.castTotals.keys()])];
+ const soloKeys=[...groups].filter(k=>!k.includes('|')),unitKeys=[...groups].filter(k=>k.includes('|'));
+ const incomplete2026=r.annual2026&&recordGroups113.some(g=>!own11(counts,groupKey113(g)));
+ const solo=chekiCountSlice114(r.entries,'all','solo'),unit=chekiCountSlice114(r.entries,'all','unit');
+ const periods=chekiPeriods114(r,statsYear113,statsMonth113);
+ return '<h3>CHEKI RECORD <small>チェキ実績表</small></h3>'+chekiControls114()+'<section><div class="muted">'+statsPeriod113()+'</div><div class="price">'+(month2026?'—':formatCount115(r.total,pendingSum115(r.entries))+'枚')+'</div><small>実枚数（ソロ＋ユニット） · ()内は未受取</small><button class="wide" onclick="exportCheki115()">チェキ実績を画像保存</button>'+(incomplete2026?'<p class="notice">2026年分は未入力の項目があります。登録済みのみ集計しています。</p>':'')+'<div class="stats-metrics113"><div><small>ソロ</small><b>'+(month2026?'—':formatCount115(solo.total,solo.pendingTotal)+'枚')+'</b></div><div><small>ユニット</small><b>'+(month2026?'—':formatCount115(unit.total,unit.pendingTotal)+'枚')+'</b></div></div>'+compactChekiTable114(['実枚数','片面','両面','デコ','未分類','合計'],[['全体',...chekiTypes114.map(k=>month2026?'—':formatCount115(r.types[k],pendingSum115(r.entries.filter(e=>e.type===k)))),month2026?'—':formatCount115(r.total,pendingSum115(r.entries))]])+'</section>'+
+ chekiMatrix114(r,periods,castIds,unitKeys)+
+ chekiBreakdown114(r,'キャスト別・種類別合計（ユニット含む）',castIds,r.castTypes,id=>chekiCastName114(id,r))+
+ chekiBreakdown114(r,'ソロチェキ・種類別合計',soloKeys,r.groupTypes,k=>chekiGroupName114(k,r))+
+ chekiBreakdown114(r,'ユニットチェキ・種類別合計',unitKeys,r.groupTypes,k=>chekiGroupName114(k,r))+
+ (r.unknown.length?'<section><h3>集計対象外・要確認</h3><small>旧方式の複数人注文など、実枚数を確定できない項目は推測して加算しません。</small>'+r.unknown.map(x=>'<p>'+x.date+' · '+esc11(x.name)+'<br><small>'+esc11(x.reason)+'</small></p>').join('')+'</section>':'')+'<section><h3>手動登録</h3><button class="wide" onclick="editCheki2026_113()" '+disabled+'>2026年の年間枚数を入力</button><button class="wide" onclick="editShino113()" '+disabled+'>しのちゃんの枚数を登録（2027年〜）</button>'+ (s.manualShino113||[]).filter(x=>x.date.startsWith(filter)).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>'<div class="row"><span>'+x.date+' · '+formatCount115(x.qty,x.pending115)+'枚<br><small>'+chekiKnownTypes114.map(t=>chekiTypeNames114[t]+' '+formatCount115(x.types114?.[t],t==='deco'?x.pending115:0)).join(' · ')+' · 未分類 '+(x.qty-typeSum114(x.types114))+'</small></span><button onclick="editShino113(\''+x.date+'\')" '+disabled+'>編集</button></div>').join('')+'</section>'
+}
+
+// Budget is deliberately detached from s, current(), persistence and game functions.
+let budget113=null;
+function createBudget113(){
+ const cfg=copy11(billConfig11());return {cfg,ext:0,mode:'normal',drink:cfg.menu.find(m=>m.enabled&&m.id==='drink600')?.id||cfg.menu.find(m=>m.enabled&&m.category==='drink')?.id||'',bonus:false,lines:[]}
+}
+function ensureBudget113(){return budget113??(budget113=createBudget113())}
+function budgetCharge113(b){return price11(b.cfg.charge,b.cfg.tax)*(b.mode==='birthday'?0:b.ext+(b.mode==='normal'?1:0))}
+function budgetBonus113(b){return b.bonus?['cheki','castdrink'].reduce((a,id)=>a+price11(menu11(id,b.cfg),b.cfg.tax),0):0}
+function budgetDrink113(b){return b.initial115!==undefined?(b.initial115?.unit||0):b.drink?price11(menu11(b.drink,b.cfg),b.cfg.tax):0}
+function budgetTotal113(b){return budgetCharge113(b)+budgetBonus113(b)+budgetDrink113(b)+lineSum11(b.lines)+lineSum11(b.extensions115||[])}
+function budgetSet113(key,x){
+ const b=ensureBudget113();
+ if(key==='mode'&&own11(chargeLabels11,x))b.mode=x;
+ else if(key==='ext'&&int11(Number(x),1000))b.ext=Number(x);
+ else if(key==='drink'&&(x===''||b.cfg.menu.some(m=>m.id===x&&m.category==='drink'&&m.enabled)))b.drink=x;
+ else if(key==='bonus')b.bonus=!!x;else return;render()
+}
+function budgetReset113(){if(confirm('予算の入力内容をリセットしますか？')){budget113=createBudget113();render()}}
+function budgetOrder113(cat,editIndex=-1){
+ if(page!=='budget'||!billCategories11.includes(cat))return;
+ const b=ensureBudget113(),cfg=b.cfg,old=b.lines[editIndex],food=cat==='food',custom=['event','other'].includes(cat)||food;
+ const list=cfg.menu.filter(m=>m.enabled&&m.category===cat);
+ if(!list.length&&!custom&&!old)return alert('メニュー編集で追加してください。');
+ const opts=list.map(m=>'<option value="'+m.id+'" '+(old?.menuId===m.id?'selected':'')+'>'+esc11(m.name)+' · '+money(price11(m,cfg.tax))+'</option>').join('');
+ const body=(food?'':'<label>商品<select id="bm113">'+opts+(custom?'<option value="custom" '+(old&&!old.menuId?'selected':'')+'>自由入力</option>':'')+'</select></label>')+(custom?'<div id="bcustom113"><label>商品名<input id="bn113" maxlength="80" value="'+esc11(old?.name||'')+'" placeholder="'+(food?'キャストフード':'イベントメニュー')+'"></label><label>本体価格'+fieldPrice11('bp113',old&&!old.menuId?old.unit-old.surcharge:'')+taxSelect11('bt113',old?'in':'ex')+'</label>'+(food?'':'<label class="row">キャストフード基本料を追加<input type="checkbox" id="bextra113" '+(old?.surcharge?'checked':'')+'></label>')+'</div>':'')+'<label>'+(cat==='cheki'?'撮影枚数':'数量')+'<input type="number" id="bqty113" min="1" max="100" value="'+(old?.qty||1)+'" required></label>'+(cat==='cheki'?'<label>1枚に写るキャスト人数<input type="number" id="bpeople113" min="1" max="20" value="'+(old?.people113||1)+'" required></label>':'')+'<p class="notice" id="bpreview113"></p>';
+ function read(d){
+  const id=food?'custom':d.querySelector('#bm113').value,qty=Number(d.querySelector('#bqty113').value),people=cat==='cheki'?Number(d.querySelector('#bpeople113').value):1;
+  if(!int11(qty,100)||!qty||!int11(people,20)||!people)return null;
+  if(id!=='custom'){const m=list.find(x=>x.id===id);if(!m)return null;const unit=price11(m,cfg.tax)*people;if(!int11(unit,20000000))return null;return {name:m.name,category:cat,qty,unit,surcharge:0,menuId:id,people113:people}}
+  const raw=d.querySelector('#bp113').value,kind=d.querySelector('#bt113').value,name=d.querySelector('#bn113').value.trim()||(food?'キャストフード':'その他');
+  if(!moneyInput11(raw)||!nonempty11(name,80))return null;
+  const surcharge=food||d.querySelector('#bextra113')?.checked?price11(cfg.food,cfg.tax):0,unit=taxPrice11(Number(raw),kind,cfg.tax)+surcharge;
+  if(!int11(unit,20000000))return null;return {name,category:cat,qty,unit,surcharge,people113:people}
+ }
+ const d=editor('予算：'+billCategoryNames11[cat],body,'来店履歴・会計には反映しません。',e=>{if(page!=='budget'||budget113!==b)return false;const l=read(e);if(!l){alert('価格・数量を入力してください');return false}if(editIndex>=0)b.lines[editIndex]=l;else b.lines.push(l);render();return true});
+ const preview=()=>{if(custom&&!food)d.querySelector('#bcustom113').hidden=d.querySelector('#bm113').value!=='custom';const l=read(d);d.querySelector('#bpreview113').textContent=l?'小計 '+money(l.qty*l.unit):'金額を入力してください'};
+ d.addEventListener('input',preview);d.addEventListener('change',preview);preview()
+}
+function budgetRemove113(i){const b=ensureBudget113();if(page==='budget'&&b.lines[i]&&confirm('この予算項目を取り消しますか？')){b.lines.splice(i,1);render()}}
+function budgetUI113(){
+ const b=ensureBudget113(),cfg=b.cfg;
+ const amount=(label,n)=>'<div class="row"><span>'+label+'</span><b>'+money(n)+'</b></div>';
+ return '<h2>BUDGET SIMULATOR</h2><div class="jp">予算シミュレーター</div><section><small>仮会計（税込）</small><div class="price">'+money(budgetTotal113(b))+'</div><p class="muted">新規来店を開始せず計算できます。実際の会計・履歴には反映されません。アプリを閉じて再読み込みすると入力内容は消えます。料金設定の変更後は予算リセットで最新単価を反映します。</p>'+
+ '<label>チャージ特典<select onchange="budgetSet113(\'mode\',this.value)">'+Object.entries(chargeLabels11).map(([k,n])=>'<option value="'+k+'" '+(b.mode===k?'selected':'')+'>'+n+'</option>').join('')+'</select></label>'+amount('チャージ合計',budgetCharge113(b))+'<div class="orderrow"><span>延長 '+money(b.mode==='birthday'?0:price11(cfg.charge,cfg.tax))+'/h</span><button onclick="budgetExtend115(-1)" '+(!b.ext?'disabled':'')+'>−</button><b>'+b.ext+'</b><button onclick="budgetExtend115(1)">＋</button></div>' + budgetInitialUI115(b) + budgetExtensionUI115(b) + amount('初回注文',budgetDrink113(b))+'<label class="row"><span>ログインボーナスを含める</span><input type="checkbox" '+(b.bonus?'checked':'')+' onchange="budgetSet113(\'bonus\',this.checked)"></label>'+amount('ログインボーナス',budgetBonus113(b))+amount('追加注文',lineSum11(b.lines))+'</section><section><h3>注文追加</h3><div class="bill-categories11">'+billCategories11.map(cat=>'<button onclick="budgetOrder113(\''+cat+'\')">'+billCategoryNames11[cat]+'</button>').join('')+'</div>'+b.lines.map((l,i)=>'<div class="bill-order11"><span>'+esc11(l.name)+' ×'+l.qty+(l.category==='cheki'?'枚 ×'+l.people113+'人':'')+'<br><small>'+money(l.qty*l.unit)+'</small></span><div class="bill-buttons11"><button onclick="budgetOrder113(\''+l.category+'\','+i+')">編集</button><button onclick="budgetRemove113('+i+')">取消</button></div></div>').join('')+'</section><button class="wide" onclick="budgetReset113()">予算リセット</button>'
+}
+function openBudgetTitle113(el){el.remove();admin=false;go('budget')}
+const baseOpening113=opening;
+opening=function(){baseOpening113();const el=document.querySelector('.opening');if(el)el.querySelector('button').insertAdjacentHTML('afterend','<button class="budget-title113" onclick="openBudgetTitle113(this.closest(\'.opening\'))">予算シミュレーター</button>')};
+function scheduleNow113(){const d=dayJST113();scheduleSelected112=d.slice(0,7)+'-'+(Number(d.slice(-2))<=15?1:2);render()}
+
+function visitMatrix113(st){
+ if(!st.dates.length)return '';
+ return '<div class="stats-scroll113"><table class="stats-table113 visit-matrix113"><thead><tr><th>日付</th>'+scheduleCasts112.map(c=>'<th style="color:'+c.color+'">'+c.name.replace('ちゃん','')+'</th>').join('')+'</tr></thead><tbody>'+st.dates.map(d=>'<tr><td>'+d.slice(5).replace('-','/')+'</td>'+scheduleCasts112.map(c=>'<td style="color:'+(st.days.get(d).has(c.id)?c.color:'#657085')+'">'+(st.days.get(d).has(c.id)?'○':'—')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+function importVisitData113(raw){
+ if(!recordWritable113())return false;let data;try{data=typeof raw==='string'?JSON.parse(raw):raw}catch(e){alert('JSON形式を確認してください');return false}
+ if(!data||data.format!=='chimu-land-visit-record'||data.version!==1||!validManual113(data.visits)||data.visits.some(v=>v.date>dayJST113())){alert('来店実績データの日付・形式を確認してください');return false}
+ const map=new Map((s.manualVisits113||[]).map(v=>[v.date,normalize113(v.casts)]));
+ for(const v of data.visits)map.set(v.date,normalize113([...(map.get(v.date)||[]),...v.casts]));
+ if(!confirm(data.visits.length+'日分の手動来店記録を統合します。既存の会計と注文は変更しません。'))return false;
+ return persistEdit11(()=>s.manualVisits113=[...map].map(([date,casts])=>({date,casts})).sort((a,b)=>a.date.localeCompare(b.date)))
+}
+function importVisits113(){
+ if(!recordWritable113())return;
+ const d=editor('来店実績データ取込','<label>JSONファイル<input type="file" id="visitfile113" accept=".json,application/json"></label><label>JSONデータ<textarea id="visitjson113" rows="6"></textarea></label>','同じ日付はキャストを統合します。会計や注文には反映されません。',e=>importVisitData113(e.querySelector('#visitjson113').value));
+ d.querySelector('#visitfile113').onchange=async()=>{const f=d.querySelector('#visitfile113').files?.[0];if(f&&f.size<=1000000){try{d.querySelector('#visitjson113').value=await f.text()}catch(e){alert('ファイルを読み取れませんでした')}}else if(f)alert('1MB以下のJSONを選択してください')}
+}
+
+// DEV3 — receipt state is independent of order price and physical photo count.
+const formatCount115=(total=0,pending=0)=>String((total||0)-(pending||0))+((pending||0)>0?'('+pending+')':'');
+const pendingSum115=entries=>entries.reduce((n,e)=>n+(e.u||0),0);
+const isDeco115=l=>l.category==='cheki'&&(l.menuId==='deco'||(!['cheki','double'].includes(l.menuId)&&/デコチェキ/.test(l.name)));
+const prevRow115=rowValid11;
+rowValid11=l=>prevRow115(l)&&(l.unreceived115===undefined||int11(l.unreceived115,l.qty)&&(l.unreceived115===0||isDeco115(l)));
+const prevSettings115=validSettings;
+validSettings=o=>prevSettings115(o)&&
+ (o.cheki2026Pending115===undefined||scheduleObj112(o.cheki2026Pending115)&&Object.entries(o.cheki2026Pending115).every(([k,n])=>own11(o.cheki2026_113||{},k)&&int11(n,o.cheki2026Types114?.[k]?.deco||0)))&&
+ (o.manualShino113||[]).every(x=>x.pending115===undefined||int11(x.pending115,x.types114?.deco||0))&&
+ Object.entries(o.schedule112||{}).every(([k,p])=>p.absences115===undefined||scheduleObj112(p.absences115)&&Object.entries(p.absences115).every(([d,ids])=>scheduleDates112(k).includes(d)&&validIds113(ids)));
+const prevCatalog115=catalogLine11;
+catalogLine11=function(id,qty=1,casts=[],config=billConfig11()){const l=prevCatalog115(id,qty,casts,config);if(isDeco115(l))l.unreceived115=qty;return l};
+const prevReward115=rewardProduct11;
+rewardProduct11=function(rate,id,n=1){return prevReward115(rate,id,n).map(l=>{if(id==='deco'){l.menuId='deco';l.unreceived115=l.qty}return l})};
+const prevDetail115=lineDetail11;
+lineDetail11=function(l,showMoney=true){let html=prevDetail115(l,showMoney);if(isDeco115(l))html=html.replace('</small>',' · '+formatCount115(l.qty,l.unreceived115)+'枚（受取・未受取）</small>');return html};
+const prevChangeQty115=changeOrderQty11;
+changeOrderQty11=function(id,d){const l=current()?.bill11?.lines.find(x=>x.id===id);if(!l||!isDeco115(l)||!visitWritable11()||![-1,1].includes(d)||l.qty+d<=0)return prevChangeQty115(id,d);if(l.qty+d>10000)return;persistEdit11(()=>{const old=l.unreceived115||0;l.qty+=d;l.unreceived115=d>0?old+1:Math.max(0,old-1)})};
+const receiptField115=(id,value,max=1000000)=>'<label>未受取（デコチェキ）<input type="number" min="0" max="'+max+'" step="1" inputmode="numeric" id="'+id+'" value="'+value+'"></label>';
+function typedReceived115(types,pending){const t={...(types||{})};if(t.deco!==undefined)t.deco-=pending;return t}
+function readReceiptCount115(d,totalId,prefix,pendingId,max){
+ const x=readTypedCount114(d,totalId,prefix,max),raw=d.querySelector('#'+pendingId).value,u=raw===''?0:Number(raw);
+ if(!x||!int11(u,max))return null;if(x.qty===null&&!u)return x;const qty=(x.qty||0)+u;if(!int11(qty,max))return null;
+ return {qty,types:{...x.types,...(u?{deco:(x.types.deco||0)+u}:{})},u}
+}
+editCheki2026_113=function(){
+ if(!recordWritable113())return;const old=s.cheki2026_113||{},details=s.cheki2026Types114||{},pending=s.cheki2026Pending115||{};
+ editor('2026年チェキ実績を入力','<p class="muted">受取済みの合計と未受取を別々に入力。種類別欄は受取済み分のみです。</p>'+recordGroups113.map((g,i)=>{
+ const k=groupKey113(g),u=pending[k]||0;return '<div class="prize-edit11"><b>'+esc11(labelGroup113(g))+(g.length===1?'（ソロ）':'（ユニット）')+'</b><label>受取済み合計<input type="number" min="0" max="1000000" step="1" id="count2026_'+i+'" placeholder="未入力" value="'+(old[k]===undefined?'':old[k]-u)+'"></label>'+receiptField115('pending2026_'+i,u)+typesFields114('type2026_'+i+'_',typedReceived115(details[k],u))+'</div>'
+ }).join(''),'例：受取34・未受取21 → 34(21)／注文55枚。2026年は年単位のみ。',d=>{
+ if(!recordWritable113())return false;const next={},nTypes={},pend={};
+ for(let i=0;i<recordGroups113.length;i++){const x=readReceiptCount115(d,'count2026_'+i,'type2026_'+i+'_','pending2026_'+i,1000000);if(!x){alert('枚数を確認してください');return false}if(x.qty===null)continue;const k=groupKey113(recordGroups113[i]);next[k]=x.qty;if(Object.keys(x.types).length)nTypes[k]=x.types;if(x.u)pend[k]=x.u}
+ return persistEdit11(()=>{s.cheki2026_113=next;s.cheki2026Types114=nTypes;s.cheki2026Pending115=pend})
+ })
+};
+editShino113=function(date=null){
+ if(!recordWritable113())return;const old=(s.manualShino113||[]).find(x=>x.date===date),u=old?.pending115||0;
+ const d=editor('しのちゃん・チェキ実績','<label>来店日<input id="shinodate113" type="date" min="2027-01-01" max="'+dayJST113()+'" required value="'+(date||dayJST113())+'"></label><label>受取済み合計<input id="shinoqty113" type="number" min="0" max="10000" step="1" placeholder="種類別から自動計算" value="'+(old?old.qty-u:'')+'"></label>'+receiptField115('shinopending115',u,10000)+typesFields114('shinotype114_',typedReceived115(old?.types114,u)),old?'<button type="button" class="wide dangerbtn" id="remove113">削除</button>':'種類別欄は受取済み分のみ。会計に反映しません。',e=>{
+ const dt=e.querySelector('#shinodate113').value,x=readReceiptCount115(e,'shinoqty113','shinotype114_','shinopending115',10000);
+ if(!recordWritable113()||!validDay113(dt)||dt<'2027-01-01'||dt>dayJST113()||!x?.qty){alert('日付・枚数を確認してください');return false}
+ if((s.manualShino113||[]).some(x=>x!==old&&x.date===dt)&&!confirm('その日の登録を置き換えますか？'))return false;
+ return persistEdit11(()=>s.manualShino113=[...(s.manualShino113||[]).filter(x=>x!==old&&x.date!==dt),{date:dt,qty:x.qty,types114:x.types,pending115:x.u||0}])
+ });if(old)d.querySelector('#remove113').onclick=()=>{if(recordWritable113()&&confirm('この記録を削除しますか？')&&persistEdit11(()=>s.manualShino113=s.manualShino113.filter(x=>x!==old)))d.close()}
+};
+function receiptRows115(){
+ const out=[];for(const [k,n] of Object.entries(s.cheki2026_113||{})){const qty=s.cheki2026Types114?.[k]?.deco||0;if(qty)out.push({date:'2026年',name:labelGroup113(k.split('|')),qty,u:s.cheki2026Pending115?.[k]||0,set(v){(s.cheki2026Pending115??={})[k]=v}})}
+ for(const x of s.manualShino113||[]){const qty=x.types114?.deco||0;if(qty)out.push({date:x.date,name:'しのちゃん',qty,u:x.pending115||0,set(v){x.pending115=v}})}
+ for(const v of s.visits){if(actualDate113(v)<'2027-01-01')continue;for(const l of allVisitLines11(v))if(isDeco115(l)&&l.casts.length&&!l.pending&&!l.casts.some(c=>['shino','legacy'].includes(c.id))&&(l.casts.length===1||l.photo113!==undefined))out.push({date:actualDate113(v),name:l.casts.map(c=>c.name).join(' ＆ '),qty:l.qty,u:l.unreceived115||0,set(n){l.unreceived115=n}})}
+ return out.sort((a,b)=>b.date.localeCompare(a.date))
+}
+function receiptManage115(){
+ if(testMode||busy||!(page==='history'||page==='admin'&&admin))return;
+ const rows=receiptRows115(),u=rows.reduce((n,x)=>n+x.u,0);
+ editor('デコチェキ受取管理','<p class="price">未受取 '+u+'枚</p><p class="muted">注文日ごとに受取状況を修正します。会計・注文枚数は変更しません。</p>'+(!rows.length?'<p>デコチェキの記録がありません。</p>':rows.map((x,i)=>'<div class="prize-edit11"><small>'+esc11(x.date)+'</small><b> '+esc11(x.name)+'</b><div>注文 '+x.qty+'枚 ／ 受取 '+(x.qty-x.u)+'枚</div>'+receiptField115('rp115_'+i,x.u,x.qty)+'</div>').join('')),'',d=>{
+ if(testMode||busy)return false;const a=rows.map((x,i)=>{const raw=d.querySelector('#rp115_'+i).value;return raw===''?NaN:Number(raw)});if(a.some((n,i)=>!int11(n,rows[i].qty))){alert('未受取は注文枚数以下にしてください');return false}return persistEdit11(()=>rows.forEach((x,i)=>x.set(a[i])))
+ })
+}
+const priorChekiView115=chekiRecordView113;
+chekiRecordView113=function(){return priorChekiView115().replace('<h3>手動登録</h3>','<h3>手動登録・受取管理</h3><button class="wide" onclick="receiptManage115()" '+(testMode?'disabled':'')+'>デコチェキ受取管理</button>')};
+const oldSettingsUI115=settingsUI;
+settingsUI=function(){return '<section><h3>チェキ受取管理</h3><button class="wide" onclick="receiptManage115()" '+(testMode?'disabled':'')+'>デコチェキ受取管理</button></section>'+oldSettingsUI115()};
+// Cheki order editing: exact subtype, per-person snapshot, and receipt status.
+photoEdit113=function(id){
+ if(!visitWritable11())return;const v=current(),b=billForCurrent11(),l=b.lines.find(x=>x.id===id);if(!l||l.photo113===undefined)return;
+ const cfg=billConfig11(),list=cfg.menu.filter(m=>m.category==='cheki'&&(m.enabled||m.id===l.menuId)),oldType=l.menuId|| (isDeco115(l)?'deco':l.name==='両面チェキ'?'double':'cheki');
+ const d=editor('チェキ注文編集','<label>種類<select id="phototype115">'+list.map(m=>'<option value="'+m.id+'" '+(m.id===oldType?'selected':'')+'>'+esc11(m.name)+'</option>').join('')+'</select></label><label>撮影枚数<input id="qty11" type="number" min="1" max="10000" value="'+l.qty+'"></label><label>1人あたり税込単価'+fieldPrice11('price11',l.photo113)+'</label>'+castPicker11(l.casts)+'<div id="receive115">'+receiptField115('unreceived115',l.unreceived115||0,10000)+'</div><p id="photoTotal113" class="notice"></p>','<button type="button" class="wide dangerbtn" id="remove11">注文取消</button>',e=>{
+ const m=list.find(m=>m.id===e.querySelector('#phototype115').value),qty=orderQty11(e),raw=e.querySelector('#price11').value,cs=castRead11(e,l.casts),u=m&&isDeco115({...m,menuId:m.id})?Number(e.querySelector('#unreceived115').value):0;
+ if(!visitWritable11()||current()!==v||!m||!int11(qty,10000)||!qty||!moneyInput11(raw)||!cs.length||cs.length>20||!int11(Number(raw)*cs.length,20000000)||!int11(u,qty)){alert('種類・枚数・単価・キャストを確認してください');return false}
+ return persistEdit11(()=>{l.name=m.name;l.menuId=m.id;l.qty=qty;l.unreceived115=u;photoLine113(l,Number(raw),cs)})
+ });
+ const sel=d.querySelector('#phototype115'),qty=d.querySelector('#qty11'),rec=d.querySelector('#unreceived115'),price=d.querySelector('#price11');
+ let prevType=oldType,prevQty=l.qty;
+ const show=()=>{const n=photoCountSelected113(d),q=Number(qty.value),base=Number(price.value),m=list.find(m=>m.id===sel.value);d.querySelector('#receive115').hidden=!m||!isDeco115({...m,menuId:m.id});d.querySelector('#photoTotal113').textContent=n&&q>0&&base>=0?q+'枚 × '+n+'人 × '+money(base)+' = '+money(q*n*base):'キャスト・枚数を指定してください'};
+ sel.onchange=()=>{const m=list.find(m=>m.id===sel.value);if(!m)return;price.value=price11(m,l.taxRate);if(sel.value!==prevType)rec.value=isDeco115({...m,menuId:m.id})?qty.value:0;prevType=sel.value;show()};
+ qty.oninput=()=>{const q=Number(qty.value),n=Number(rec.value);if(int11(q)&&int11(n))rec.value=Math.max(0,Math.min(q,n+q-prevQty));prevQty=q;show()};
+ d.addEventListener('input',show);d.addEventListener('change',show);show();
+ d.querySelector('#remove11').onclick=()=>{if(visitWritable11()&&confirm('この注文を取り消しますか？')&&persistEdit11(()=>b.lines=b.lines.filter(x=>x!==l)))d.close()}
+};
+// Self orders can be catalog items or custom limited drinks/food.
+billCategories11.push('selffood');billCategoryNames11.selffood='自分用フード';
+function selfOptions115(cfg){return cfg.menu.filter(m=>m.enabled&&['drink','selffood'].includes(m.category))}
+function selfFields115(cfg,old=null,allowNone=true){
+ const list=selfOptions115(cfg),id=old?'keep':list[0]?.id||'custom';
+ return '<label>自分用注文<select id="self115">'+(old?'<option value="keep">現在：'+esc11(old.name)+' · '+money(old.unit)+'</option>':'')+list.map(m=>'<option value="'+m.id+'" '+(m.id===id?'selected':'')+'>'+esc11(m.name)+' · '+money(price11(m,cfg.tax))+'</option>').join('')+'<option value="custom" '+(id==='custom'?'selected':'')+'>限定・自由入力</option>'+(allowNone?'<option value="">なし・後で追加</option>':'')+'</select></label><div id="customself115" '+(id!=='custom'?'hidden':'')+'><label>種類<select id="selfcat115"><option value="drink">自分用ドリンク</option><option value="selffood" '+(old?.category==='selffood'?'selected':'')+'>自分用フード</option></select></label><label>商品名<input id="selfname115" maxlength="80" value="'+esc11(old?.name||'')+'"></label><label>単価'+fieldPrice11('selfprice115',old?.unit??'')+taxSelect11('selftax115',old?'in':'ex')+'</label></div>'
+}
+function bindSelf115(d){d.querySelector('#self115').onchange=()=>d.querySelector('#customself115').hidden=d.querySelector('#self115').value!=='custom'}
+function readSelf115(d,cfg,old=null,allowNone=true){
+ const id=d.querySelector('#self115').value;
+ if(id==='keep'&&old)return old;if(id===''&&allowNone)return null;
+ if(id==='custom'){const name=d.querySelector('#selfname115').value.trim(),p=readPrice11(d,'selfprice115','selftax115'),category=d.querySelector('#selfcat115').value;
+ if(!nonempty11(name,80)||!p||!['drink','selffood'].includes(category))return undefined;return newLine11(name,1,price11(p,cfg.tax),[],{category,taxRate:cfg.tax})}
+ const m=selfOptions115(cfg).find(m=>m.id===id);return m?catalogLine11(m.id,1,[],cfg):undefined
+}
+const modeFields115=m=>'<label>チャージ特典<select id="mode11">'+Object.entries(chargeLabels11).map(([k,n])=>'<option value="'+k+'" '+(m===k?'selected':'')+'>'+n+'</option>').join('')+'</select></label>';
+start=function(){
+ if(!settingsWritable11()||current())return;const cfg=billConfig11(),d=editor('新規来店開始',modeFields115('normal')+selfFields115(cfg),'初回の限定商品・価格は自由入力できます。',e=>{
+ const mode=e.querySelector('#mode11').value,l=readSelf115(e,cfg);if(!settingsWritable11()||current()||!own11(chargeLabels11,mode)||l===undefined){alert('注文・金額を確認してください');return false}
+ return persistEdit11(()=>{s.active={date:new Date().toISOString(),ext:0,bonus:false,orders:items.map(()=>0),rewards:[],bill11:defaultBill11(null,cfg)};s.active.bill11.mode=mode;s.active.bill11.initialDrink=l})
+ });bindSelf115(d)
+};
+editVisitCharge11=function(){
+ if(!visitWritable11())return;const v=current(),b=billForCurrent11(),cfg=billConfig11(),d=editor('チャージ・初回注文',modeFields115(b.mode)+(b.legacy?'':selfFields115(cfg,b.initialDrink)),b.legacy?'旧版の基本料金は固定です。':'初回注文はこの来店だけ変更します。',e=>{
+ const mode=e.querySelector('#mode11').value,l=b.legacy?b.initialDrink:readSelf115(e,cfg,b.initialDrink);if(!visitWritable11()||current()!==v||!own11(chargeLabels11,mode)||l===undefined){alert('注文・金額を確認してください');return false}
+ return persistEdit11(()=>{b.mode=mode;b.initialDrink=l})
+ });if(!b.legacy)bindSelf115(d)
+};
+const extensionLines115=b=>(b.extensions115||[]).filter(Boolean);
+const prevBill115=validVisitBill11;
+validVisitBill11=b=>prevBill115(b)&&(b.extensions115===undefined||Array.isArray(b.extensions115)&&b.extensions115.length<=1000&&b.extensions115.every(l=>l===null||rowValid11(l)&&l.qty===1&&!l.pending&&!l.casts.length&&['drink','selffood'].includes(l.category))&&lineListValid11(extensionLines115(b)));
+const prevVisit115=validVisit;
+validVisit=v=>prevVisit115(v)&&(v.bill11?.extensions115===undefined||v.bill11.extensions115.length===v.ext-v.bill11.legacyExt);
+const extArray115=v=>Array.from({length:Math.max(0,v.ext-v.bill11.legacyExt)},(_,i)=>v.bill11.extensions115?.[i]||null);
+function editExt115(i){
+ if(!visitWritable11())return;const v=current(),b=billForCurrent11(),a=extArray115(v),old=a[i],add=i===a.length,cfg=billConfig11();
+ if(i<0||i>a.length||add&&v.ext>=1000)return;
+ const d=editor(add?'延長注文（1時間）':'延長注文編集',selfFields115(cfg,old,false),'延長ごとに自分用ドリンクまたはフード1品。',e=>{
+ const l=readSelf115(e,cfg,old,false);if(!visitWritable11()||current()!==v||!l){alert('ドリンクまたはフードを選択・入力してください');return false}
+ return persistEdit11(()=>{a[i]=l;b.extensions115=a;if(add)v.ext++})
+ });bindSelf115(d)
+}
+adjust=function(i,d){if(!visitWritable11()||i!==-1||![-1,1].includes(d))return;const v=current(),b=billForCurrent11(),a=extArray115(v);if(d>0)return editExt115(a.length);if(!a.length)return;persistEdit11(()=>{a.pop();b.extensions115=a;v.ext--})};
+function extensionUI115(v){
+ const a=extArray115(v);if(!a.length)return '';return '<div class="ext115"><b>延長時の注文</b>'+a.map((l,i)=>'<div class="row"><span>'+(i+1+v.bill11.legacyExt)+'時間目の延長<br><small>'+(l?esc11(l.name)+' · '+money(l.unit):'旧記録・注文未登録')+'</small></span><button onclick="editExt115('+i+')" '+(testMode?'disabled':'')+'>編集</button></div>').join('')+'</div>'
+}
+function budgetInitialLine115(b){const m=b.drink?menu11(b.drink,b.cfg):null;return b.initial115!==undefined?b.initial115:m?{name:m.name,unit:price11(m,b.cfg.tax),category:m.category,menuId:m.id,qty:1}:null}
+function budgetInitialUI115(b){const l=budgetInitialLine115(b);return '<div class="row"><span>初回注文<br><small>'+(l?esc11(l.name):'なし')+'</small></span><button onclick="budgetSelfEdit115(-1)">編集</button></div>'}
+function budgetExtensionUI115(b){return (b.extensions115||[]).map((l,i)=>'<div class="row"><span>延長 '+(i+1)+'h<br><small>'+esc11(l.name)+' · '+money(l.unit)+'</small></span><button onclick="budgetSelfEdit115('+i+')">編集</button></div>').join('')}
+function budgetSelfEdit115(i){
+ if(page!=='budget')return;const b=ensureBudget113(),a=b.extensions115||[],initial=i===-1,add=!initial&&i===a.length,old=initial?budgetInitialLine115(b):a[i];if(i<-1||i>a.length||add&&b.ext>=1000)return;
+ const d=editor(initial?'予算：初回注文':'予算：延長注文',selfFields115(b.cfg,old,initial),'本番の会計には記録されません。',e=>{
+ const l=readSelf115(e,b.cfg,old,initial);if(page!=='budget'||budget113!==b||l===undefined||!initial&&!l){alert('注文・金額を確認してください');return false}
+ if(initial)b.initial115=l;else{a[i]=l;b.extensions115=a;b.ext=a.length}render();return true
+ });bindSelf115(d)
+}
+function budgetExtend115(dir){const b=ensureBudget113();if(dir===1)return budgetSelfEdit115((b.extensions115||[]).length);if(dir===-1&&b.ext){(b.extensions115||[]).pop();b.ext=(b.extensions115||[]).length;render()}}
+const prevBudgetSet115=budgetSet113;
+budgetSet113=function(k,v){if(k==='ext'){if(Number(v)===ensureBudget113().ext+1)return budgetExtend115(1);if(Number(v)===ensureBudget113().ext-1)return budgetExtend115(-1);return}if(k==='drink')delete ensureBudget113().initial115;return prevBudgetSet115(k,v)};
+// Sudden absences: preserve shifts and plans, override visual status.
+function effectiveShift115(data,d,id){return data.absences115?.[d]?.includes(id)?'absent':data.shifts[d]?.[id]}
+const prevShift115=scheduleShift112,prevShiftStatus115=scheduleShiftStatus112;
+scheduleShift112=v=>v==='absent'?'休み':prevShift115(v);
+function shiftCard116(data,d,id){const rest=effectiveShift115(data,d,id)==='absent',orig=data.shifts[d]?.[id];return rest?(orig&&orig!=='off'?esc11(orig)+'<span class="rest-note116">(休み)</span>':'<span class="rest-note116">(休み)</span>'):esc11(scheduleShiftStatus112(orig))}
+scheduleShiftStatus112=v=>v==='absent'?'休み':prevShiftStatus115(v);
+scheduleEditShift112=function(d){
+ if(testMode||!scheduleDates112(scheduleSelected112).includes(d))return;const k=scheduleSelected112,data=scheduleData112(k),row=data.shifts[d]||{};
+ editor(scheduleDateLabel112(d)+' 出勤情報',scheduleCasts112.map(c=>{const v=effectiveShift115(data,d,c.id);return '<label>'+c.name+'<select id="ss'+c.id+'">'+[['unknown','未発表'],['off','非出勤'],['shift','出勤'],['absent','休み（急な変更）']].map(([id,n])=>'<option value="'+id+'" '+((v==null?'unknown':['off','absent'].includes(v)?v:'shift')===id?'selected':'')+'>'+n+'</option>').join('')+'</select><input id="st'+c.id+'" maxlength="24" placeholder="例：17-23" value="'+esc11(row[c.id]==null||row[c.id]==='off'?'':row[c.id])+'"></label>'}).join(''),'休みの場合も元の出勤時間を残します。来店予定は自動削除しません。',e=>{
+ const next={},absent=[];for(const c of scheduleCasts112){const state=e.querySelector('#ss'+c.id).value,t=e.querySelector('#st'+c.id).value.trim();if(state==='absent'){absent.push(c.id);next[c.id]=t||row[c.id]||null}else next[c.id]=state==='unknown'?null:state==='off'?'off':t;if(!validShift112(next[c.id])||state==='shift'&&(!t||t==='off')){alert('出勤時間を確認してください');return false}}
+ return scheduleCommit112(k,p=>{p.shifts[d]=next;(p.absences115??={})[d]=absent})
+ })
+};
+// Social image, one physical photo per solo or unit row. No billing or photos.
+function drawCheki115(c,r=chekiStats113(statsFilter113()),period=statsPeriod113()){
+ const rows=recordIds113.map(id=>({name:recordNames113[id],key:id,color:chekiColor114(id),a:r.entries.filter(e=>e.key===id)}));
+ for(const [k] of r.groups)if(k.includes('|'))rows.push({name:chekiGroupName114(k,r),key:k,color:'#f5d58d',a:r.entries.filter(e=>e.key===k)});
+ for(const [k] of r.groups)if(!k.includes('|')&&!recordIds113.includes(k))rows.push({name:chekiGroupName114(k,r),key:k,color:'#f5d58d',a:r.entries.filter(e=>e.key===k)});
+ const month2026=statsYear113===2026&&statsMonth113;
+ const W=1080,H=270+rows.length*94+145;c.width=W;c.height=H;const ctx=c.getContext('2d');if(!ctx)return false;ctx.fillStyle='#101827';ctx.fillRect(0,0,W,H);
+ const tx=(str,x,y,color,size,align='center',max=W-90)=>{ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillStyle=color;ctx.font='700 '+size+'px "Hiragino Sans","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif';ctx.fillText(str,x,y,max)};
+ tx('CHIMU LAND',540,62,'#f5d58d',28);tx('チェキ実績',540,120,'#f4f5fb',52);tx(period,540,178,'#a4b5cc',31);
+ let y=235;for(const row of rows){ctx.fillStyle='#182439';ctx.fillRect(50,y,980,82);const count=row.a.reduce((n,e)=>n+e.n,0);tx(row.name,78,y+41,row.color,38,'left',660);tx(month2026||statsYear113===2026&&!own11(s.cheki2026_113||{},row.key)?'—':formatCount115(count,pendingSum115(row.a))+'枚',1002,y+41,'#f4f5fb',43,'right',240);y+=94}
+ ctx.strokeStyle='#b59959';ctx.strokeRect(50,y+5,980,88);tx('合計（実枚数）',78,y+49,'#f5d58d',36,'left',600);tx(month2026?'—':formatCount115(r.total,pendingSum115(r.entries))+'枚',1002,y+49,'#f5d58d',43,'right',240);tx('()内は未受取',540,y+126,'#a4b5cc',27);if(r.annual2026&&recordGroups113.some(g=>!own11(s.cheki2026_113||{},groupKey113(g))))tx('2026年は登録済み分のみ',540,y+166,'#a4b5cc',24);return true
+}
+function exportCheki115(){
+ const c=document.createElement('canvas');if(!drawCheki115(c))return alert('画像の生成に対応していません。');
+ const d=document.createElement('dialog');d.className='sns-preview115';d.innerHTML='<h2>チェキ実績画像</h2><img alt="チェキ実績" src="'+c.toDataURL('image/png')+'"><p class="muted">長押しで画像を保存・共有することもできます。</p><button class="gold wide" id="savecheki115">PNGを保存</button><button class="wide" data-close>閉じる</button>';const file='チェキ実績_'+statsPeriod113()+'.png';
+ d.querySelector('#savecheki115').onclick=()=>c.toBlob(blob=>{if(!blob)return alert('画像を作成できませんでした');const a=document.createElement('a');a.download=file;a.href=URL.createObjectURL(blob);document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},5000)},'image/png');
+ d.querySelector('[data-close]').onclick=()=>d.close();d.addEventListener('close',()=>d.remove());document.body.append(d);d.showModal()
+}
 
 render();opening();</script></html>
